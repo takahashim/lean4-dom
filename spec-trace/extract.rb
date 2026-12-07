@@ -9,7 +9,7 @@
 # algorithm の単位は次のどれかで始まる段落（`<ol>` の外にあるもの）である。
 #
 #   * `<div algorithm>` の最初の段落
-#   * `To <dfn>…</dfn>` で始まる段落
+#   * `To <dfn>…</dfn>` で始まる段落（`To determine the <dfn>` のように、間に二語まではさんでよい）
 #   * `method steps` / `getter steps` / `setter steps` / `constructor steps` を述べる段落
 #
 # 段落が `:` で終わるなら、直後の `<ol>` がその step である。番号は Bikeshed の
@@ -125,7 +125,7 @@ module Trace
       end
       return keys if keys.any?
 
-      if para =~ /\A<p>\s*(?:To|When asked to)\s+<dfn/ || (in_div && dfns.any?) ||
+      if para =~ /\A<p>\s*(?:To|When asked to)\s+(?:[a-z]+\s+){0,2}<dfn/ || (in_div && dfns.any?) ||
             (dfns.any? && para =~ /\bthese\s+(?:getter\s+and\s+setter\s+)?steps\b/)
         t, inner = dfns.first
         keys << dfn_id(t, inner)
