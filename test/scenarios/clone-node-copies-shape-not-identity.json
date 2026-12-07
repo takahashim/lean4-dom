@@ -11,13 +11,18 @@
         "alg": "concept-node-clone",
         "step": "4-5",
         "text": "If parent is non-null, then append copy to",
-        "last": "If subtree is true, then for each child"
+        "last": "If subtree is true"
+      },
+      {
+        "alg": "clone-the-children",
+        "step": "1",
+        "text": "For each child of node's children, in tree order"
       },
       {
         "alg": "clone-a-single-node"
       }
     ],
-    "note": "clone a node の step 2 で copy を作り、step 4 で parent が非 null なら copy を append し、step 5 で subtree なら children を tree order で clone する。shallow な clone は attribute を写すが children を写さない。deep な clone は subtree ぜんぶを写す。どちらも copy は原本とは別の node なので、原本の隣に入れると両方が木に並ぶ。"
+    "note": "clone a node の step 2 で copy を作り、step 4 で parent が非 null なら copy を append し、step 5 で subtree なら clone the children を呼び、その step 1 で children を tree order で clone する。shallow な clone は attribute を写すが children を写さない。deep な clone は subtree ぜんぶを写す。どちらも copy は原本とは別の node なので、原本の隣に入れると両方が木に並ぶ。"
   },
   "nodes": [
     { "id": 0, "kind": "document" },

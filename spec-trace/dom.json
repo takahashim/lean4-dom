@@ -1,6 +1,6 @@
 {
   "spec": "dom",
-  "commit": "e4f4f4f0ace83fe6c52ab68e047351ce7f2dcd69",
+  "commit": "ad06dc4daaf29b7382324948e7a77d9316a5fdd3",
   "algorithms": [
     {
       "key": "concept-ordered-set-parser",
@@ -11,7 +11,7 @@
         "ordered-sets"
       ],
       "line": 148,
-      "title": "The ordered set parser takes a string input and then runs these steps:",
+      "title": "The ordered set parser takes input (a string) and then runs these steps:",
       "steps": [
         {
           "n": "1",
@@ -34,7 +34,7 @@
           "text": "Return tokens."
         }
       ],
-      "hash": "ae37cbce66f4144a"
+      "hash": "7872252e40c8ff63"
     },
     {
       "key": "concept-ordered-set-serializer",
@@ -45,9 +45,9 @@
         "ordered-sets"
       ],
       "line": 165,
-      "title": "The ordered set serializer takes a set and returns the concatenation of set using U+0020 SPACE.",
+      "title": "The ordered set serializer takes set and returns the concatenation of set using U+0020 SPACE.",
       "steps": [],
-      "hash": "7e88f20504cb0d0a"
+      "hash": "02b9af8fdb2b10b7"
     },
     {
       "key": "scope-match-a-selectors-string",
@@ -58,7 +58,7 @@
         "selectors"
       ],
       "line": 173,
-      "title": "To scope-match a selectors string given a string selectors against a node node:",
+      "title": "To scope-match a selectors string given selectors (a string) against node (a node):",
       "steps": [
         {
           "n": "1",
@@ -76,7 +76,7 @@
           "text": "Return the result of match a selector against a tree with selector and node's root using scoping root node. [[!SELECTORS4]]."
         }
       ],
-      "hash": "00a8aa9a95953a0d"
+      "hash": "eb3708b928d46054"
     },
     {
       "key": "valid-namespace-prefix",
@@ -162,7 +162,7 @@
         "namespaces"
       ],
       "line": 251,
-      "title": "To validate and extract a namespace and qualifiedName, given a context:",
+      "title": "To validate and extract namespace and qualifiedName, given context:",
       "steps": [
         {
           "n": "1",
@@ -240,7 +240,7 @@
           "text": "Return (namespace, prefix, localName)."
         }
       ],
-      "hash": "8bd7202e05adf679"
+      "hash": "00cec3c15fec37e2"
     },
     {
       "key": "dom-event-target",
@@ -508,9 +508,9 @@
         "interface-event"
       ],
       "line": 760,
-      "title": "To set the canceled flag, given an event event, if event's cancelable attribute value is true and event's in passive listener flag is unset, then set event's ca",
+      "title": "To set the canceled flag, given event (an event), if event's cancelable attribute value is true and event's in passive listener flag is unset, then set event's ",
       "steps": [],
-      "hash": "b015b708353ce1d3"
+      "hash": "9292d1383807211f"
     },
     {
       "key": "dom-event-returnvalue",
@@ -586,7 +586,7 @@
         "interface-event"
       ],
       "line": 801,
-      "title": "To initialize an event, with type, bubbles, and cancelable, run these steps:",
+      "title": "To initialize event, given type, bubbles, and cancelable:",
       "steps": [
         {
           "n": "1",
@@ -624,7 +624,7 @@
           "text": "Set event's cancelable attribute to cancelable."
         }
       ],
-      "hash": "cb724e75ccd73381"
+      "hash": "55d066e82ee0e8c4"
     },
     {
       "key": "dom-event-initevent",
@@ -730,7 +730,7 @@
         "constructing-events"
       ],
       "line": 935,
-      "title": "To create an event using eventInterface, which must be either Event or an interface that inherits from it, and optionally given a realm realm, run these steps:",
+      "title": "To create an event given eventInterface (Event or an interface that inherits from it) and an optional realm (a realm):",
       "steps": [
         {
           "n": "1",
@@ -758,7 +758,7 @@
           "text": "Return event."
         }
       ],
-      "hash": "6f94eac6b75608de"
+      "hash": "dc35d3ecb5194380"
     },
     {
       "key": "inner-event-creation-steps",
@@ -769,7 +769,7 @@
         "constructing-events"
       ],
       "line": 972,
-      "title": "The inner event creation steps, given an eventInterface, realm, time, and dictionary, are as follows:",
+      "title": "The inner event creation steps, given eventInterface, realm, time, and dictionary, are as follows:",
       "steps": [
         {
           "n": "1",
@@ -802,7 +802,7 @@
           "text": "Return event."
         }
       ],
-      "hash": "e43b7acb444c4989"
+      "hash": "a352b3d8733c997c"
     },
     {
       "key": "concept-flatten-options",
@@ -813,7 +813,7 @@
         "interface-eventtarget"
       ],
       "line": 1139,
-      "title": "To flatten options, run these steps:",
+      "title": "To flatten options:",
       "steps": [
         {
           "n": "1",
@@ -826,7 +826,7 @@
           "text": "Return |options|[\"capture\"]."
         }
       ],
-      "hash": "4886fab1d30a9342"
+      "hash": "39c8ceb948ef5cc8"
     },
     {
       "key": "event-flatten-more",
@@ -836,8 +836,8 @@
         "events",
         "interface-eventtarget"
       ],
-      "line": 1150,
-      "title": "To flatten more options, run these steps:",
+      "line": 1149,
+      "title": "To flatten more options:",
       "steps": [
         {
           "n": "1",
@@ -880,7 +880,7 @@
           "text": "Return capture, passive, once, and signal."
         }
       ],
-      "hash": "d2ae2f630159f66a"
+      "hash": "8b0338e3eccfc31b"
     },
     {
       "key": "dom-eventtarget-eventtarget",
@@ -890,7 +890,7 @@
         "events",
         "interface-eventtarget"
       ],
-      "line": 1177,
+      "line": 1175,
       "title": "The new EventTarget() constructor steps are to do nothing.",
       "steps": [],
       "hash": "a427cfcda1756927"
@@ -903,8 +903,8 @@
         "events",
         "interface-eventtarget"
       ],
-      "line": 1190,
-      "title": "The default passive value, given an event type |type| and an EventTarget |eventTarget|, is determined as follows:",
+      "line": 1188,
+      "title": "The default passive value, given |type| (a string) and |eventTarget| (an EventTarget), is determined as follows:",
       "steps": [
         {
           "n": "1",
@@ -917,7 +917,7 @@
           "text": "Return false."
         }
       ],
-      "hash": "fe892d41e56dd117"
+      "hash": "96d2d4d2c27c6597"
     },
     {
       "key": "add-an-event-listener",
@@ -927,8 +927,8 @@
         "events",
         "interface-eventtarget"
       ],
-      "line": 1212,
-      "title": "To add an event listener, given an EventTarget object eventTarget and an event listener listener, run these steps:",
+      "line": 1210,
+      "title": "To add an event listener, given eventTarget (an EventTarget object) and listener (an event listener):",
       "steps": [
         {
           "n": "1",
@@ -966,7 +966,7 @@
           "text": "Remove an event listener with eventTarget and listener."
         }
       ],
-      "hash": "0edbb4ac48e15c9d"
+      "hash": "bb0523d4e31c8bdf"
     },
     {
       "key": "dom-eventtarget-addeventlistener",
@@ -976,7 +976,7 @@
         "events",
         "interface-eventtarget"
       ],
-      "line": 1254,
+      "line": 1252,
       "title": "The addEventListener(type, callback, options) method steps are:",
       "steps": [
         {
@@ -1000,8 +1000,8 @@
         "events",
         "interface-eventtarget"
       ],
-      "line": 1271,
-      "title": "To remove an event listener, given an EventTarget object eventTarget and an event listener listener, run these steps:",
+      "line": 1269,
+      "title": "To remove an event listener, given eventTarget (an EventTarget object) and listener (an event listener):",
       "steps": [
         {
           "n": "1",
@@ -1014,7 +1014,7 @@
           "text": "Set listener's removed to true and remove listener from eventTarget's event listener list."
         }
       ],
-      "hash": "e8518ee4d2efcd4c"
+      "hash": "5a5007d6a673b5c8"
     },
     {
       "key": "remove-all-event-listeners",
@@ -1024,10 +1024,10 @@
         "events",
         "interface-eventtarget"
       ],
-      "line": 1290,
-      "title": "To remove all event listeners, given an EventTarget object eventTarget: for each listener of eventTarget's event listener list: remove an event listener with ev",
+      "line": 1288,
+      "title": "To remove all event listeners, given eventTarget (an EventTarget object): for each listener of eventTarget's event listener list: remove an event listener with ",
       "steps": [],
-      "hash": "95eb0cbd54268a4d"
+      "hash": "db705ef32bace869"
     },
     {
       "key": "dom-eventtarget-removeeventlistener",
@@ -1037,7 +1037,7 @@
         "events",
         "interface-eventtarget"
       ],
-      "line": 1299,
+      "line": 1297,
       "title": "The removeEventListener(type, callback, options) method steps are:",
       "steps": [
         {
@@ -1061,7 +1061,7 @@
         "events",
         "interface-eventtarget"
       ],
-      "line": 1319,
+      "line": 1317,
       "title": "The dispatchEvent(event) method steps are:",
       "steps": [
         {
@@ -1090,8 +1090,8 @@
         "events",
         "observing-event-listeners"
       ],
-      "line": 1356,
-      "title": "To legacy-obtain service worker fetch event listener callbacks given a ServiceWorkerGlobalScope global, run these steps. They return a list of EventListener obj",
+      "line": 1354,
+      "title": "To legacy-obtain service worker fetch event listener callbacks given global (a ServiceWorkerGlobalScope), run these steps. They return a list of EventListener o",
       "steps": [
         {
           "n": "1",
@@ -1109,7 +1109,7 @@
           "text": "Return callbacks."
         }
       ],
-      "hash": "076d53988b4a0d11"
+      "hash": "7b227334d32e9dbd"
     },
     {
       "key": "concept-event-dispatch",
@@ -1119,8 +1119,8 @@
         "events",
         "dispatching-events"
       ],
-      "line": 1377,
-      "title": "To dispatch an event event to an EventTarget object target, with an optional legacy target override flag and an optional legacyOutputDidListenersThrowFlag:",
+      "line": 1375,
+      "title": "To dispatch event (an event) to target (an EventTarget object), given an optional legacy target override flag and an optional legacyOutputDidListenersThrowFlag:",
       "steps": [
         {
           "n": "1",
@@ -1413,7 +1413,7 @@
           "text": "Return false if event's canceled flag is set; otherwise true."
         }
       ],
-      "hash": "825e0e5ec38f6f54"
+      "hash": "d5ce77761d4907c0"
     },
     {
       "key": "concept-event-path-append",
@@ -1423,8 +1423,8 @@
         "events",
         "dispatching-events"
       ],
-      "line": 1582,
-      "title": "To append to an event path, given an event event, an EventTarget object invocationTarget, a potential event target shadowAdjustedTarget, a potential event targe",
+      "line": 1580,
+      "title": "To append to an event path, given event (an event), invocationTarget (an EventTarget object), shadowAdjustedTarget (a potential event target), relatedTarget (a ",
       "steps": [
         {
           "n": "1",
@@ -1452,7 +1452,7 @@
           "text": "Append a new event path item to event's path whose invocation target is invocationTarget, invocation-target-in-shadow-tree is invocationTargetInShadowTree, shad"
         }
       ],
-      "hash": "58bcbba1e5b0273f"
+      "hash": "a3485db1267d0e16"
     },
     {
       "key": "concept-event-listener-invoke",
@@ -1462,8 +1462,8 @@
         "events",
         "dispatching-events"
       ],
-      "line": 1612,
-      "title": "To invoke, given an event path item pathItem, an event event, a string phase, and an optional legacyOutputDidListenersThrowFlag:",
+      "line": 1610,
+      "title": "To invoke, given pathItem (an event path item), event (an event), phase (a string), and an optional legacyOutputDidListenersThrowFlag:",
       "steps": [
         {
           "n": "1",
@@ -1541,7 +1541,7 @@
           "text": "Set event's type attribute value to originalEventType."
         }
       ],
-      "hash": "901664b3efa9b4d0"
+      "hash": "1f559df3ebfbad5c"
     },
     {
       "key": "concept-event-listener-inner-invoke",
@@ -1551,8 +1551,8 @@
         "events",
         "dispatching-events"
       ],
-      "line": 1682,
-      "title": "To inner invoke, given an event event, a list of event listeners listeners, a string phase, a boolean invocationTargetInShadowTree, and an optional legacyOutput",
+      "line": 1680,
+      "title": "To inner invoke, given event (an event), listeners (a list of event listeners), phase (a string), invocationTargetInShadowTree (a boolean), and an optional lega",
       "steps": [
         {
           "n": "1",
@@ -1670,7 +1670,7 @@
           "text": "Return found."
         }
       ],
-      "hash": "19ae6a4cbe616765"
+      "hash": "8e49e5296b83c41f"
     },
     {
       "key": "concept-event-fire",
@@ -1680,7 +1680,7 @@
         "events",
         "firing-events"
       ],
-      "line": 1776,
+      "line": 1774,
       "title": "To fire an event named e at target, optionally using an eventConstructor, with a description of how IDL attributes are to be initialized, and a legacy target ov",
       "steps": [
         {
@@ -1734,7 +1734,7 @@
           "text": "Return result."
         }
       ],
-      "hash": "d365fb4e624bc2b8"
+      "hash": "442cc2a905782ce0"
     },
     {
       "key": "dom-abortcontroller-abortcontroller",
@@ -1744,7 +1744,7 @@
         "aborting-ongoing-activities",
         "interface-abortcontroller"
       ],
-      "line": 1945,
+      "line": 1943,
       "title": "The new AbortController() constructor steps are:",
       "steps": [
         {
@@ -1768,7 +1768,7 @@
         "aborting-ongoing-activities",
         "interface-abortcontroller"
       ],
-      "line": 1956,
+      "line": 1954,
       "title": "The signal getter steps are to return this's signal.",
       "steps": [],
       "hash": "1bee1a047153d596"
@@ -1781,7 +1781,7 @@
         "aborting-ongoing-activities",
         "interface-abortcontroller"
       ],
-      "line": 1960,
+      "line": 1958,
       "title": "The abort(reason) method steps are to signal abort on this with reason if it is given.",
       "steps": [],
       "hash": "50d128f0dbdcd287"
@@ -1794,10 +1794,10 @@
         "aborting-ongoing-activities",
         "interface-abortcontroller"
       ],
-      "line": 1965,
-      "title": "To signal abort on an AbortController controller with an optional reason, signal abort on controller's signal with reason if it is given.",
+      "line": 1963,
+      "title": "To signal abort on controller (an AbortController) given an optional reason, signal abort on controller's signal with reason if it is given.",
       "steps": [],
-      "hash": "87b93ed6e63d81fb"
+      "hash": "e8c95cdadb05e8e8"
     },
     {
       "key": "dom-abortsignal-abort",
@@ -1807,7 +1807,7 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2039,
+      "line": 2037,
       "title": "The static abort(reason) method steps are:",
       "steps": [
         {
@@ -1836,7 +1836,7 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2053,
+      "line": 2051,
       "title": "The static timeout(milliseconds) method steps are:",
       "steps": [
         {
@@ -1875,7 +1875,7 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2080,
+      "line": 2078,
       "title": "The static any(signals) method steps are to return the result of creating a dependent abort signal from signals using AbortSignal and the current realm.",
       "steps": [],
       "hash": "ae9700ba81e8cc4d"
@@ -1888,7 +1888,7 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2085,
+      "line": 2083,
       "title": "The aborted getter steps are to return true if this is [=AbortSignal/aborted=]; otherwise false.",
       "steps": [],
       "hash": "2881b82dc479bb1a"
@@ -1901,7 +1901,7 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2088,
+      "line": 2086,
       "title": "The reason getter steps are to return this's abort reason.",
       "steps": [],
       "hash": "3497dc4b959f2489"
@@ -1914,7 +1914,7 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2091,
+      "line": 2089,
       "title": "The throwIfAborted() method steps are to throw this's abort reason, if this is [=AbortSignal/aborted=].",
       "steps": [],
       "hash": "da531432e8bd7794"
@@ -1927,8 +1927,8 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2131,
-      "title": "To add an algorithm algorithm to an AbortSignal object signal:",
+      "line": 2129,
+      "title": "To add algorithm (an algorithm) to signal (an AbortSignal object):",
       "steps": [
         {
           "n": "1",
@@ -1941,7 +1941,7 @@
           "text": "Append algorithm to signal's abort algorithms."
         }
       ],
-      "hash": "c76596d5e39c2389"
+      "hash": "afcc3b7602ac28dd"
     },
     {
       "key": "abortsignal-remove",
@@ -1951,10 +1951,10 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2143,
-      "title": "To remove an algorithm algorithm from an AbortSignal signal, remove algorithm from signal's abort algorithms.",
+      "line": 2141,
+      "title": "To remove algorithm (an algorithm) from signal (an AbortSignal), remove algorithm from signal's abort algorithms.",
       "steps": [],
-      "hash": "4ef3e9009da74af2"
+      "hash": "ff0c8a8b403b99bf"
     },
     {
       "key": "abortsignal-signal-abort",
@@ -1964,8 +1964,8 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2149,
-      "title": "To signal abort, given an AbortSignal object signal and an optional reason:",
+      "line": 2147,
+      "title": "To signal abort, given signal (an AbortSignal object) and an optional reason:",
       "steps": [
         {
           "n": "1",
@@ -2013,7 +2013,7 @@
           "text": "For each dependentSignal of dependentSignalsToAbort, run the abort steps for dependentSignal."
         }
       ],
-      "hash": "d81be7948365517d"
+      "hash": "932b9fb05b83c124"
     },
     {
       "key": "run-the-abort-steps",
@@ -2023,8 +2023,8 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2185,
-      "title": "To run the abort steps for an AbortSignal signal:",
+      "line": 2183,
+      "title": "To run the abort steps for signal (an AbortSignal):",
       "steps": [
         {
           "n": "1",
@@ -2042,7 +2042,7 @@
           "text": "[=Fire an event=] named abort at signal."
         }
       ],
-      "hash": "6d6f3daa4a933562"
+      "hash": "839dad316decedb7"
     },
     {
       "key": "create-a-dependent-abort-signal",
@@ -2052,8 +2052,8 @@
         "aborting-ongoing-activities",
         "interface-AbortSignal"
       ],
-      "line": 2198,
-      "title": "To create a dependent abort signal from a list of AbortSignal objects signals, using signalInterface, which must be either AbortSignal or an interface that inhe",
+      "line": 2196,
+      "title": "To create a dependent abort signal from signals (a list of AbortSignal objects), given signalInterface (AbortSignal or an interface that inherits from it) and r",
       "steps": [
         {
           "n": "1",
@@ -2116,7 +2116,7 @@
           "text": "Return resultSignal."
         }
       ],
-      "hash": "bc18ce942662f247"
+      "hash": "c829430a0660cc9a"
     },
     {
       "key": "concept-node-length",
@@ -2126,8 +2126,8 @@
         "nodes",
         "node-trees"
       ],
-      "line": 2447,
-      "title": "To determine the length of a node node, run these steps:",
+      "line": 2445,
+      "title": "To determine the length of node (a node):",
       "steps": [
         {
           "n": "1",
@@ -2145,7 +2145,7 @@
           "text": "Return the number of node's children."
         }
       ],
-      "hash": "a5fea0dd5b6075e1"
+      "hash": "883dc1d65bdf6c11"
     },
     {
       "key": "find-a-slot",
@@ -2157,8 +2157,8 @@
         "shadow-trees",
         "finding-slots-and-slotables"
       ],
-      "line": 2587,
-      "title": "To find a slot for a given slottable slottable and an optional boolean open (default false):",
+      "line": 2585,
+      "title": "To find a slot for slottable (a slottable) given open (a boolean) with default false:",
       "steps": [
         {
           "n": "1",
@@ -2191,7 +2191,7 @@
           "text": "Return the first slot in tree order in shadow's descendants whose name is slottable's name, if any; otherwise null."
         }
       ],
-      "hash": "f2a480df43f2ab0c"
+      "hash": "53ea919e1ec0b7c3"
     },
     {
       "key": "find-slotables",
@@ -2203,8 +2203,8 @@
         "shadow-trees",
         "finding-slots-and-slotables"
       ],
-      "line": 2613,
-      "title": "To find slottables for a given slot slot:",
+      "line": 2611,
+      "title": "To find slottables for slot (a slot):",
       "steps": [
         {
           "n": "1",
@@ -2257,7 +2257,7 @@
           "text": "Return result."
         }
       ],
-      "hash": "4cc811b59905044a"
+      "hash": "d9e0ea64d5ce337c"
     },
     {
       "key": "find-flattened-slotables",
@@ -2269,8 +2269,8 @@
         "shadow-trees",
         "finding-slots-and-slotables"
       ],
-      "line": 2651,
-      "title": "To find flattened slottables for a given slot slot:",
+      "line": 2648,
+      "title": "To find flattened slottables for slot (a slot):",
       "steps": [
         {
           "n": "1",
@@ -2323,7 +2323,7 @@
           "text": "Return result."
         }
       ],
-      "hash": "3a9dcc5f7ba1f04f"
+      "hash": "1303712c72bc81ea"
     },
     {
       "key": "assign-slotables",
@@ -2335,8 +2335,8 @@
         "shadow-trees",
         "assigning-slotables-and-slots"
       ],
-      "line": 2691,
-      "title": "To assign slottables for a slot slot:",
+      "line": 2688,
+      "title": "To assign slottables for slot (a slot):",
       "steps": [
         {
           "n": "1",
@@ -2359,7 +2359,7 @@
           "text": "For each slottable of slottables: set slottable's assigned slot to slot."
         }
       ],
-      "hash": "18f8915dd3564dd5"
+      "hash": "078c6c79ecd8c1da"
     },
     {
       "key": "assign-slotables-for-a-tree",
@@ -2371,10 +2371,10 @@
         "shadow-trees",
         "assigning-slotables-and-slots"
       ],
-      "line": 2707,
-      "title": "To assign slottables for a tree, given a node root, run assign slottables for each slot of root's inclusive descendants, in tree order.",
+      "line": 2704,
+      "title": "To assign slottables for a tree, given root (a node), run assign slottables for each slot of root's inclusive descendants, in tree order.",
       "steps": [],
-      "hash": "b8366ad258720c68"
+      "hash": "2ee73c81c67848da"
     },
     {
       "key": "assign-a-slot",
@@ -2386,8 +2386,8 @@
         "shadow-trees",
         "assigning-slotables-and-slots"
       ],
-      "line": 2713,
-      "title": "To assign a slot, given a slottable slottable:",
+      "line": 2710,
+      "title": "To assign a slot, given slottable (a slottable):",
       "steps": [
         {
           "n": "1",
@@ -2400,7 +2400,7 @@
           "text": "If slot is non-null, then run assign slottables for slot."
         }
       ],
-      "hash": "b07d229ba6b2fb95"
+      "hash": "5e5d4d1c31819ac7"
     },
     {
       "key": "signal-a-slot-change",
@@ -2412,8 +2412,8 @@
         "shadow-trees",
         "signaling-slot-change"
       ],
-      "line": 2728,
-      "title": "To signal a slot change, for a slot slot:",
+      "line": 2725,
+      "title": "To signal a slot change, for slot (a slot):",
       "steps": [
         {
           "n": "1",
@@ -2426,7 +2426,7 @@
           "text": "Queue a mutation observer microtask."
         }
       ],
-      "hash": "d5ab889ef697d5b8"
+      "hash": "85842c00e988bdfb"
     },
     {
       "key": "concept-node-ensure-pre-insertion-validity",
@@ -2437,8 +2437,8 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 2742,
-      "title": "To ensure pre-insert validity given a node node, a node parent, null or a node child, and a list of nodes childrenToExclude:",
+      "line": 2739,
+      "title": "To ensure pre-insert validity given node (a node), parent (a node), child (null or a node), and childrenToExclude (a list of nodes):",
       "steps": [
         {
           "n": "1",
@@ -2526,7 +2526,7 @@
           "text": "If any of the following are true: parent has a doctype child that childrenToExclude does not contain; child is non-null and an element is preceding child; or ch"
         }
       ],
-      "hash": "95959472a81df880"
+      "hash": "0b6c8feaf831c329"
     },
     {
       "key": "concept-node-pre-insert",
@@ -2537,8 +2537,8 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 2831,
-      "title": "To pre-insert a node node into a node parent before null or node child:",
+      "line": 2828,
+      "title": "To pre-insert node (a node) into parent (a node) before child (null or a node):",
       "steps": [
         {
           "n": "1",
@@ -2566,7 +2566,7 @@
           "text": "Return node."
         }
       ],
-      "hash": "276122e7b025f935"
+      "hash": "97de090899c0b554"
     },
     {
       "key": "concept-node-insert-ext",
@@ -2577,7 +2577,7 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 2851,
+      "line": 2848,
       "title": "Specifications may define insertion steps for all or some nodes. The algorithm is passed insertedNode, as indicated in the insert algorithm below. These steps m",
       "steps": [],
       "hash": "e0ca59fce79c1ad6"
@@ -2591,7 +2591,7 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 2905,
+      "line": 2902,
       "title": "Specifications may also define post-connection steps for all or some nodes. The algorithm is passed connectedNode, as indicated in the insert algorithm below.",
       "steps": [],
       "hash": "7ce4e3672c580621"
@@ -2605,7 +2605,7 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 2920,
+      "line": 2917,
       "title": "Specifications may define children changed steps for all or some nodes. The algorithm is passed no argument and is called from insert, remove, and replace data.",
       "steps": [],
       "hash": "c66b4cfd4f060821"
@@ -2619,8 +2619,8 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 2927,
-      "title": "To insert a node node into a node parent before null or a node child, with an optional boolean suppressObservers (default false):",
+      "line": 2924,
+      "title": "To insert node (a node) into parent (a node) before child (null or a node), given suppressObservers (a boolean) with default false:",
       "steps": [
         {
           "n": "1",
@@ -2773,7 +2773,7 @@
           "text": "For each node of staticNodeList: if node is connected, then run the post-connection steps with node."
         }
       ],
-      "hash": "07eb7df3e517997f"
+      "hash": "c3a5a1810916c224"
     },
     {
       "key": "concept-node-append",
@@ -2784,10 +2784,10 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 3066,
-      "title": "To append a node node to a node parent: pre-insert node into parent before null.",
+      "line": 3063,
+      "title": "To append node (a node) to parent (a node): pre-insert node into parent before null.",
       "steps": [],
-      "hash": "675107f8f786bd03"
+      "hash": "cd026d9b756e1ca4"
     },
     {
       "key": "concept-node-move-ext",
@@ -2798,10 +2798,10 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 3074,
-      "title": "Specifications may define moving steps for all or some nodes. The algorithm is passed a node movedNode, a boolean isSubtreeRoot, and a node oldAncestor as indic",
+      "line": 3071,
+      "title": "Specifications may define moving steps for all or some nodes. The algorithm is passed movedNode (a node), isSubtreeRoot (a boolean), and oldAncestor (a node) as",
       "steps": [],
-      "hash": "38a7091c19aee4b8"
+      "hash": "82f5dc5c59811ece"
     },
     {
       "key": "move",
@@ -2812,8 +2812,8 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 3086,
-      "title": "To move a node node into a node newParent before null or a node child:",
+      "line": 3083,
+      "title": "To move node (a node) into newParent (a node) before child (null or a node):",
       "steps": [
         {
           "n": "1",
@@ -2986,7 +2986,7 @@
           "text": "Queue a tree mutation record for newParent with « node », « », newPreviousSibling, and child."
         }
       ],
-      "hash": "cdcb80a07de9ba1d"
+      "hash": "63b98a73bbc5770f"
     },
     {
       "key": "concept-node-replace",
@@ -2997,8 +2997,8 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 3221,
-      "title": "To replace a node child with a node node within a node parent:",
+      "line": 3218,
+      "title": "To replace child (a node) with node (a node) within parent (a node):",
       "steps": [
         {
           "n": "1",
@@ -3066,7 +3066,7 @@
           "text": "Return child."
         }
       ],
-      "hash": "3416ec81c9b62345"
+      "hash": "18cc1aeae10f0369"
     },
     {
       "key": "concept-node-replace-all",
@@ -3077,8 +3077,8 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 3267,
-      "title": "To replace all with a node or null node within a node parent:",
+      "line": 3264,
+      "title": "To replace all with node (a node or null) within parent (a node):",
       "steps": [
         {
           "n": "1",
@@ -3116,7 +3116,7 @@
           "text": "If either addedNodes or removedNodes is not empty, then queue a tree mutation record for parent with addedNodes, removedNodes, null, and null."
         }
       ],
-      "hash": "3976b6e250b9dacf"
+      "hash": "618f0941bee7f829"
     },
     {
       "key": "concept-node-pre-remove",
@@ -3127,8 +3127,8 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 3298,
-      "title": "To pre-remove a node child from a node parent:",
+      "line": 3295,
+      "title": "To pre-remove child (a node) from parent (a node):",
       "steps": [
         {
           "n": "1",
@@ -3146,7 +3146,7 @@
           "text": "Return child."
         }
       ],
-      "hash": "51e54ed1e862e05a"
+      "hash": "592029051959cde4"
     },
     {
       "key": "concept-node-remove-ext",
@@ -3157,10 +3157,10 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 3313,
-      "title": "Specifications may define removing steps for all or some nodes. The algorithm is passed a node removedNode, a boolean isSubtreeRoot, and a node oldAncestor as i",
+      "line": 3310,
+      "title": "Specifications may define removing steps for all or some nodes. The algorithm is passed removedNode (a node), isSubtreeRoot (a boolean), and oldAncestor (a node",
       "steps": [],
-      "hash": "81efacbcdcee0a85"
+      "hash": "253b17c649634872"
     },
     {
       "key": "concept-node-remove",
@@ -3171,8 +3171,8 @@
         "node-trees",
         "mutation-algorithms"
       ],
-      "line": 3321,
-      "title": "To remove a node node, with an optional boolean suppressObservers (default false):",
+      "line": 3318,
+      "title": "To remove node (a node), given suppressObservers (a boolean) with default false:",
       "steps": [
         {
           "n": "1",
@@ -3280,7 +3280,7 @@
           "text": "Run the children changed steps for parent."
         }
       ],
-      "hash": "093c63cb1f2ff541"
+      "hash": "ab59bd8949b66116"
     },
     {
       "key": "get-an-element-by-id",
@@ -3291,10 +3291,10 @@
         "node-trees",
         "interface-nonelementparentnode"
       ],
-      "line": 3414,
-      "title": "To get an element by ID, given a node node and a string elementId, return the first element, in tree order, within node's descendants, whose ID is elementId; ot",
+      "line": 3411,
+      "title": "To get an element by ID, given node (a node) and elementId (a string), return the first element, in tree order, within node's descendants, whose ID is elementId",
       "steps": [],
-      "hash": "3adcadc5af03e1f5"
+      "hash": "9716bdff8df4d22c"
     },
     {
       "key": "dom-nonelementparentnode-getelementbyid",
@@ -3305,7 +3305,7 @@
         "node-trees",
         "interface-nonelementparentnode"
       ],
-      "line": 3421,
+      "line": 3418,
       "title": "The getElementById(elementId) method steps are to return the result of getting an element by ID given this and elementId.",
       "steps": [],
       "hash": "e0dfe6632a7366e5"
@@ -3319,7 +3319,7 @@
         "node-trees",
         "mixin-documentorshadowroot"
       ],
-      "line": 3444,
+      "line": 3441,
       "title": "The customElementRegistry getter steps are:",
       "steps": [
         {
@@ -3349,8 +3349,8 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3465,
-      "title": "To convert nodes into a node, given a list of nodes and strings nodes, and document document:",
+      "line": 3462,
+      "title": "To convert nodes into a node, given nodes (a list of nodes and strings) and document (a document):",
       "steps": [
         {
           "n": "1",
@@ -3378,7 +3378,7 @@
           "text": "Return fragment."
         }
       ],
-      "hash": "92399b0ec0a50ef1"
+      "hash": "4f2d948a6b872de6"
     },
     {
       "key": "dom-parentnode-children",
@@ -3389,7 +3389,7 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3565,
+      "line": 3562,
       "title": "The children getter steps are to return an HTMLCollection collection rooted at this matching only element children.",
       "steps": [],
       "hash": "f5446497ef3d5624"
@@ -3403,7 +3403,7 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3571,
+      "line": 3568,
       "title": "The firstElementChild getter steps are to return the first child that is an element; otherwise null.",
       "steps": [],
       "hash": "b2071c29131d01d7"
@@ -3417,7 +3417,7 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3576,
+      "line": 3573,
       "title": "The lastElementChild getter steps are to return the last child that is an element; otherwise null.",
       "steps": [],
       "hash": "051208b56fca43a6"
@@ -3431,7 +3431,7 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3581,
+      "line": 3578,
       "title": "The childElementCount getter steps are to return the number of children of this that are elements.",
       "steps": [],
       "hash": "7323af5051a8f770"
@@ -3445,7 +3445,7 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3586,
+      "line": 3583,
       "title": "The prepend(nodes) method steps are:",
       "steps": [
         {
@@ -3470,7 +3470,7 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3598,
+      "line": 3595,
       "title": "The append(nodes) method steps are:",
       "steps": [
         {
@@ -3495,7 +3495,7 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3609,
+      "line": 3606,
       "title": "The replaceChildren(nodes) method steps are:",
       "steps": [
         {
@@ -3525,7 +3525,7 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3624,
+      "line": 3621,
       "title": "The moveBefore(node, child) method steps are:",
       "steps": [
         {
@@ -3555,7 +3555,7 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3638,
+      "line": 3635,
       "title": "The querySelector(selectors) method steps are to return the first result of running scope-match a selectors string selectors against this, if the result is not ",
       "steps": [],
       "hash": "ef3cce33f4d61808"
@@ -3569,7 +3569,7 @@
         "node-trees",
         "interface-parentnode"
       ],
-      "line": 3644,
+      "line": 3641,
       "title": "The querySelectorAll(selectors) method steps are to return the static result of running scope-match a selectors string selectors against this.",
       "steps": [],
       "hash": "40d5a8b3b370b185"
@@ -3583,7 +3583,7 @@
         "node-trees",
         "interface-nondocumenttypechildnode"
       ],
-      "line": 3676,
+      "line": 3673,
       "title": "The previousElementSibling getter steps are to return the first preceding sibling that is an element; otherwise null.",
       "steps": [],
       "hash": "29e33856b1a9070f"
@@ -3597,7 +3597,7 @@
         "node-trees",
         "interface-nondocumenttypechildnode"
       ],
-      "line": 3682,
+      "line": 3679,
       "title": "The nextElementSibling getter steps are to return the first following sibling that is an element; otherwise null.",
       "steps": [],
       "hash": "095b83a87e0c9211"
@@ -3611,7 +3611,7 @@
         "node-trees",
         "interface-childnode"
       ],
-      "line": 3732,
+      "line": 3729,
       "title": "The before(nodes) method steps are:",
       "steps": [
         {
@@ -3656,7 +3656,7 @@
         "node-trees",
         "interface-childnode"
       ],
-      "line": 3755,
+      "line": 3752,
       "title": "The after(nodes) method steps are:",
       "steps": [
         {
@@ -3696,7 +3696,7 @@
         "node-trees",
         "interface-childnode"
       ],
-      "line": 3774,
+      "line": 3771,
       "title": "The replaceWith(nodes) method steps are:",
       "steps": [
         {
@@ -3741,7 +3741,7 @@
         "node-trees",
         "interface-childnode"
       ],
-      "line": 3799,
+      "line": 3796,
       "title": "The remove() method steps are:",
       "steps": [
         {
@@ -3766,7 +3766,7 @@
         "node-trees",
         "mixin-slotable"
       ],
-      "line": 3820,
+      "line": 3817,
       "title": "The assignedSlot getter steps are to return the result of find a slot given this and true.",
       "steps": [],
       "hash": "f92c2b57fa239020"
@@ -3781,7 +3781,7 @@
         "old-style-collections",
         "interface-htmlcollection"
       ],
-      "line": 3924,
+      "line": 3921,
       "title": "The length getter steps are to return the number of nodes represented by the collection.",
       "steps": [],
       "hash": "78bed67a6d45690b"
@@ -3796,7 +3796,7 @@
         "old-style-collections",
         "interface-htmlcollection"
       ],
-      "line": 3927,
+      "line": 3924,
       "title": "The item(index) method steps are to return the indexth element in the collection. If there is no indexth element in the collection, then the method must return ",
       "steps": [],
       "hash": "b7244e147ae3ea4f"
@@ -3811,7 +3811,7 @@
         "old-style-collections",
         "interface-htmlcollection"
       ],
-      "line": 3932,
+      "line": 3929,
       "title": "The supported property names are the values from the list returned by these steps:",
       "steps": [
         {
@@ -3852,7 +3852,7 @@
         "old-style-collections",
         "interface-htmlcollection"
       ],
-      "line": 3955,
+      "line": 3952,
       "title": "The namedItem(key) method steps are:",
       "steps": [
         {
@@ -3876,7 +3876,7 @@
         "nodes",
         "mutation-observers"
       ],
-      "line": 3991,
+      "line": 3988,
       "title": "To queue a mutation observer microtask:",
       "steps": [
         {
@@ -3905,7 +3905,7 @@
         "nodes",
         "mutation-observers"
       ],
-      "line": 4005,
+      "line": 4002,
       "title": "To notify mutation observers:",
       "steps": [
         {
@@ -3974,8 +3974,8 @@
         "nodes",
         "mutation-observers"
       ],
-      "line": 4064,
-      "title": "To add transient registered observers given a node node and a node parent:",
+      "line": 4061,
+      "title": "To add transient registered observers given node (a node) and parent (a node):",
       "steps": [
         {
           "n": "1",
@@ -4023,7 +4023,7 @@
           "text": "Queue a mutation observer microtask."
         }
       ],
-      "hash": "c9be100ad102952b"
+      "hash": "138d56a031969707"
     },
     {
       "key": "remove-transient-registered-observers",
@@ -4033,8 +4033,8 @@
         "nodes",
         "mutation-observers"
       ],
-      "line": 4112,
-      "title": "To remove transient registered observers for a MutationObserver object observer:",
+      "line": 4109,
+      "title": "To remove transient registered observers for observer (a MutationObserver object):",
       "steps": [
         {
           "n": "1",
@@ -4047,7 +4047,7 @@
           "text": "Empty observer's transient node set."
         }
       ],
-      "hash": "ec33b7b649bddc58"
+      "hash": "1483d0098996e1de"
     },
     {
       "key": "dom-mutationobserver-mutationobserver",
@@ -4058,7 +4058,7 @@
         "mutation-observers",
         "interface-mutationobserver"
       ],
-      "line": 4241,
+      "line": 4238,
       "title": "The new MutationObserver(callback) constructor steps are:",
       "steps": [
         {
@@ -4088,7 +4088,7 @@
         "mutation-observers",
         "interface-mutationobserver"
       ],
-      "line": 4256,
+      "line": 4253,
       "title": "The observe(target, options) method steps are:",
       "steps": [
         {
@@ -4168,7 +4168,7 @@
         "mutation-observers",
         "interface-mutationobserver"
       ],
-      "line": 4327,
+      "line": 4324,
       "title": "The disconnect() method steps are:",
       "steps": [
         {
@@ -4203,7 +4203,7 @@
         "mutation-observers",
         "interface-mutationobserver"
       ],
-      "line": 4344,
+      "line": 4341,
       "title": "The takeRecords() method steps are:",
       "steps": [
         {
@@ -4233,8 +4233,8 @@
         "mutation-observers",
         "queueing-a-mutation-record"
       ],
-      "line": 4360,
-      "title": "To queue a mutation record of type for target with name, namespace, oldValue, addedNodes, removedNodes, previousSibling, and nextSibling:",
+      "line": 4357,
+      "title": "To queue a mutation record of type for target given name, namespace, oldValue, addedNodes, removedNodes, previousSibling, and nextSibling:",
       "steps": [
         {
           "n": "1",
@@ -4307,7 +4307,7 @@
           "text": "Queue a mutation observer microtask."
         }
       ],
-      "hash": "623466076eed6e8e"
+      "hash": "91595b604cd02144"
     },
     {
       "key": "queue-a-tree-mutation-record",
@@ -4318,8 +4318,8 @@
         "mutation-observers",
         "queueing-a-mutation-record"
       ],
-      "line": 4445,
-      "title": "To queue a tree mutation record for target with addedNodes, removedNodes, previousSibling, and nextSibling:",
+      "line": 4442,
+      "title": "To queue a tree mutation record for target given addedNodes, removedNodes, previousSibling, and nextSibling:",
       "steps": [
         {
           "n": "1",
@@ -4332,7 +4332,7 @@
           "text": "Queue a mutation record of \"childList\" for target with null, null, null, addedNodes, removedNodes, previousSibling, and nextSibling."
         }
       ],
-      "hash": "d5e072b94d92e157"
+      "hash": "6df3da9c6916f670"
     },
     {
       "key": "create-a-node",
@@ -4342,8 +4342,8 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4619,
-      "title": "To create a node that implements an interface interface, given a document document:",
+      "line": 4616,
+      "title": "To create a node that implements interface (an interface), given document (a document):",
       "steps": [
         {
           "n": "1",
@@ -4356,7 +4356,7 @@
           "text": "Return a new node that implements interface, in document's relevant realm, with its node document set to document."
         }
       ],
-      "hash": "6876f69afa32cb5d"
+      "hash": "1bdbe2f91a4e871f"
     },
     {
       "key": "dom-node-nodetype",
@@ -4366,7 +4366,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4703,
+      "line": 4700,
       "title": "The nodeType getter steps are to return the first matching statement, switching on the interface this implements:",
       "steps": [],
       "hash": "6bf0c06b08c36b28"
@@ -4379,7 +4379,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4735,
+      "line": 4732,
       "title": "The nodeName getter steps are to return the first matching statement, switching on the interface this implements:",
       "steps": [],
       "hash": "17c1c4b347226737"
@@ -4392,7 +4392,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4774,
+      "line": 4771,
       "title": "The baseURI getter steps are:",
       "steps": [
         {
@@ -4421,7 +4421,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4831,
+      "line": 4828,
       "title": "The isConnected getter steps are to return true, if this is connected; otherwise false.",
       "steps": [],
       "hash": "82cc5a593ecf9e36"
@@ -4434,7 +4434,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4834,
+      "line": 4831,
       "title": "The ownerDocument getter steps are to return null, if this is a document; otherwise this's node document.",
       "steps": [],
       "hash": "fdfbfce52e4d6f2d"
@@ -4447,7 +4447,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4841,
+      "line": 4838,
       "title": "The getRootNode(options) method steps are to return this's shadow-including root if options[\"composed\"] is true; otherwise this's root.",
       "steps": [],
       "hash": "d24efc4ee5fb143a"
@@ -4460,7 +4460,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4846,
+      "line": 4843,
       "title": "The parentNode getter steps are to return this's parent.",
       "steps": [],
       "hash": "292a7d67699ca9a2"
@@ -4473,7 +4473,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4849,
+      "line": 4846,
       "title": "The parentElement getter steps are to return this's parent element.",
       "steps": [],
       "hash": "d20aa57538178a1a"
@@ -4486,7 +4486,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4852,
+      "line": 4849,
       "title": "The hasChildNodes() method steps are to return true if this has children; otherwise false.",
       "steps": [],
       "hash": "a4be9ae72972b2f6"
@@ -4499,7 +4499,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4855,
+      "line": 4852,
       "title": "The childNodes getter steps are to return a NodeList rooted at this matching only children.",
       "steps": [],
       "hash": "39fed2550da693e7"
@@ -4512,7 +4512,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4858,
+      "line": 4855,
       "title": "The firstChild getter steps are to return this's first child.",
       "steps": [],
       "hash": "4b69519031105c58"
@@ -4525,7 +4525,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4861,
+      "line": 4858,
       "title": "The lastChild getter steps are to return this's last child.",
       "steps": [],
       "hash": "37db558c77dc15b4"
@@ -4538,7 +4538,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4864,
+      "line": 4861,
       "title": "The previousSibling getter steps are to return this's previous sibling.",
       "steps": [],
       "hash": "e5fd3731373945c2"
@@ -4551,7 +4551,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4867,
+      "line": 4864,
       "title": "The nextSibling getter steps are to return this's next sibling.",
       "steps": [],
       "hash": "b8d857912df6481c"
@@ -4564,7 +4564,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4874,
+      "line": 4871,
       "title": "The nodeValue getter steps are to return the following, switching on the interface this implements:",
       "steps": [],
       "hash": "617550ce27a06efb"
@@ -4577,7 +4577,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4888,
+      "line": 4885,
       "title": "The nodeValue setter steps are to, if the given value is null, act as if it was the empty string instead, and then do as described below, switching on the inter",
       "steps": [],
       "hash": "dde41d22c83bb68d"
@@ -4590,10 +4590,10 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4904,
-      "title": "To get text content with a node node, return the following, switching on the interface node implements:",
+      "line": 4901,
+      "title": "To get text content given node (a node), return the following, switching on the interface node implements:",
       "steps": [],
-      "hash": "6bf9b0338998b36f"
+      "hash": "4dd2c417dc6ee4db"
     },
     {
       "key": "dom-node-textcontent",
@@ -4603,7 +4603,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4922,
+      "line": 4919,
       "title": "The textContent getter steps are to return the result of running get text content with this.",
       "steps": [],
       "hash": "dd3ee74957be3001"
@@ -4616,8 +4616,8 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4925,
-      "title": "To string replace all with a string string within a node parent, run these steps:",
+      "line": 4922,
+      "title": "To string replace all with string (a string) within parent (a node):",
       "steps": [
         {
           "n": "1",
@@ -4635,7 +4635,7 @@
           "text": "Replace all with node within parent."
         }
       ],
-      "hash": "968d84e01da29185"
+      "hash": "12684d7e9c05e7be"
     },
     {
       "key": "set-text-content",
@@ -4645,10 +4645,10 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4938,
-      "title": "To set text content with a node node and a string value, do as defined below, switching on the interface node implements:",
+      "line": 4935,
+      "title": "To set text content given node (a node) and value (a string), do as defined below, switching on the interface node implements:",
       "steps": [],
-      "hash": "b37d1ddafa58f1a2"
+      "hash": "2c1bdc20b3011336"
     },
     {
       "key": "dom-node-textcontent/setter",
@@ -4658,7 +4658,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4957,
+      "line": 4955,
       "title": "The textContent setter steps are to, if the given value is null, act as if it was the empty string instead, and then run set text content with this and the give",
       "steps": [],
       "hash": "a6383ff679cddbb8"
@@ -4671,7 +4671,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 4970,
+      "line": 4968,
       "title": "The normalize() method steps are to run these steps for each descendant exclusive Text node node of this:",
       "steps": [
         {
@@ -4750,8 +4750,8 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5044,
-      "title": "To clone a node given a node node and an optional document document (default node's node document), boolean subtree (default false), node-or-null parent (defaul",
+      "line": 5042,
+      "title": "To clone a node given node (a node), document (a document) with default node's node document, subtree (a boolean) with default false, parent (a node or null) wi",
       "steps": [
         {
           "n": "1",
@@ -4775,8 +4775,23 @@
         },
         {
           "n": "5",
-          "hash": "5e6613bcf2a8e608",
-          "text": "If subtree is true, then for each child of node's children, in tree order: clone a node given child with document set to document, subtree set to subtree, paren"
+          "hash": "1beec3d977bf0690",
+          "text": "If subtree is true:"
+        },
+        {
+          "n": "5.1",
+          "hash": "c1274b45629ebbaf",
+          "text": "Let childFallbackRegistry be fallbackRegistry."
+        },
+        {
+          "n": "5.2",
+          "hash": "9e7f263f5c0fb7e5",
+          "text": "If node is an element, its custom element registry is null, and its keep custom element registry null is true, then set childFallbackRegistry to null."
+        },
+        {
+          "n": "5.3",
+          "hash": "74be119ea10d0d2c",
+          "text": "Clone the children of node into copy with document set to document, fallbackRegistry set to childFallbackRegistry, and excludeDescendant set to excludeDescendan"
         },
         {
           "n": "6",
@@ -4815,8 +4830,8 @@
         },
         {
           "n": "6.7",
-          "hash": "7a49f64fa6e84c90",
-          "text": "For each child of node's shadow root's children, in tree order: clone a node given child with document set to document, subtree set to true, and parent set to c"
+          "hash": "3441896f347a3b98",
+          "text": "Clone the children of node's shadow root into copy's shadow root with document set to document and excludeDescendant set to excludeDescendant."
         },
         {
           "n": "7",
@@ -4824,7 +4839,36 @@
           "text": "Return copy."
         }
       ],
-      "hash": "8c2ac6d60dfc7fe6"
+      "hash": "f690d53af54e1fe9"
+    },
+    {
+      "key": "clone-the-children",
+      "section": "4.4",
+      "heading": "interface-node",
+      "headings": [
+        "nodes",
+        "interface-node"
+      ],
+      "line": 5128,
+      "title": "To clone the children of node (a node) into parent (a node), given document (a document) with default node's node document, fallbackRegistry (null or a CustomEl",
+      "steps": [
+        {
+          "n": "1",
+          "hash": "93f0c01d73a4dc2a",
+          "text": "For each child of node's children, in tree order:"
+        },
+        {
+          "n": "1.1",
+          "hash": "a6a6df096f193621",
+          "text": "If excludeDescendant is non-null and excludeDescendant given child returns true, then continue."
+        },
+        {
+          "n": "1.2",
+          "hash": "9b717d93cc4b75ce",
+          "text": "Clone a node given child with document set to document, subtree set to true, parent set to parent, fallbackRegistry set to fallbackRegistry, and excludeDescenda"
+        }
+      ],
+      "hash": "2227d65121727f12"
     },
     {
       "key": "clone-a-single-node",
@@ -4834,8 +4878,8 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5118,
-      "title": "To clone a single node given a node node, document document, and null or a CustomElementRegistry object fallbackRegistry:",
+      "line": 5155,
+      "title": "To clone a single node given node (a node), document (a document), and fallbackRegistry (null or a CustomElementRegistry object):",
       "steps": [
         {
           "n": "1",
@@ -4854,8 +4898,8 @@
         },
         {
           "n": "2.2",
-          "hash": "034caebc4f68de1c",
-          "text": "If registry is null, then set registry to fallbackRegistry."
+          "hash": "3118aaf4dc8b5f6e",
+          "text": "If registry is null and node's keep custom element registry null is false, then set registry to fallbackRegistry."
         },
         {
           "n": "2.3",
@@ -4869,16 +4913,21 @@
         },
         {
           "n": "2.5",
+          "hash": "ce1bdc03b38583f0",
+          "text": "Set copy's keep custom element registry null to node's keep custom element registry null."
+        },
+        {
+          "n": "2.6",
           "hash": "b125624713b5dd87",
           "text": "For each attribute of node's attribute list:"
         },
         {
-          "n": "2.5.1",
+          "n": "2.6.1",
           "hash": "f5f5b0d0f96ce8cc",
           "text": "Let copyAttribute be the result of cloning a single node given attribute, document, and null."
         },
         {
-          "n": "2.5.2",
+          "n": "2.6.2",
           "hash": "578da59732e6bd7f",
           "text": "Append copyAttribute to copy."
         },
@@ -4943,7 +4992,7 @@
           "text": "Return copy."
         }
       ],
-      "hash": "716c90123d31bd19"
+      "hash": "3d64846dbeb77835"
     },
     {
       "key": "dom-node-clonenode",
@@ -4953,7 +5002,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5221,
+      "line": 5262,
       "title": "The cloneNode(subtree) method steps are:",
       "steps": [
         {
@@ -4977,7 +5026,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5233,
+      "line": 5274,
       "title": "A node A equals a node B if all of the following conditions are true:",
       "steps": [],
       "hash": "00d103e5cd0e7c83"
@@ -4990,7 +5039,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5276,
+      "line": 5317,
       "title": "The isEqualNode(otherNode) method steps are to return true if otherNode is non-null and this equals otherNode; otherwise false.",
       "steps": [],
       "hash": "67ab291b6c3e94c2"
@@ -5003,7 +5052,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5282,
+      "line": 5323,
       "title": "The isSameNode(otherNode) method steps are to return true if otherNode is this; otherwise false.",
       "steps": [],
       "hash": "545e4ca4f17975f0"
@@ -5016,7 +5065,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5332,
+      "line": 5373,
       "title": "The compareDocumentPosition(other) method steps are:",
       "steps": [
         {
@@ -5105,7 +5154,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5405,
+      "line": 5446,
       "title": "The contains(other) method steps are to return true if other is an inclusive descendant of this; otherwise false (including when other is null).",
       "steps": [],
       "hash": "3224e81f3cdb7dc2"
@@ -5118,8 +5167,8 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5419,
-      "title": "To locate a namespace prefix for an element using namespace, run these steps:",
+      "line": 5460,
+      "title": "To locate a namespace prefix for element given namespace:",
       "steps": [
         {
           "n": "1",
@@ -5142,7 +5191,7 @@
           "text": "Return null."
         }
       ],
-      "hash": "246e290b57bdd5fb"
+      "hash": "e34eb5aab948d210"
     },
     {
       "key": "locate-a-namespace",
@@ -5152,8 +5201,8 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5439,
-      "title": "To locate a namespace for a node using prefix, switch on the interface node implements:",
+      "line": 5480,
+      "title": "To locate a namespace for node given prefix, switch on the interface node implements:",
       "steps": [
         {
           "n": "1",
@@ -5186,7 +5235,7 @@
           "text": "Return the result of running locate a namespace on its parent element using prefix."
         }
       ],
-      "hash": "44b586ce043e3787"
+      "hash": "f9edde960ee340d2"
     },
     {
       "key": "dom-node-lookupprefix",
@@ -5196,7 +5245,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5500,
+      "line": 5541,
       "title": "The lookupPrefix(namespace) method steps are:",
       "steps": [
         {
@@ -5250,7 +5299,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5546,
+      "line": 5587,
       "title": "The lookupNamespaceURI(prefix) method steps are:",
       "steps": [
         {
@@ -5274,7 +5323,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5556,
+      "line": 5597,
       "title": "The isDefaultNamespace(namespace) method steps are:",
       "steps": [
         {
@@ -5303,7 +5352,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5571,
+      "line": 5612,
       "title": "The insertBefore(node, child) method steps are to return the result of pre-inserting node into this before child.",
       "steps": [],
       "hash": "41ded7c4ea89a938"
@@ -5316,7 +5365,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5575,
+      "line": 5616,
       "title": "The appendChild(node) method steps are to return the result of appending node to this.",
       "steps": [],
       "hash": "548e394e5fa18843"
@@ -5329,7 +5378,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5578,
+      "line": 5619,
       "title": "The replaceChild(node, child) method steps are to return the result of replacing child with node within this.",
       "steps": [],
       "hash": "359bd0b642b3d019"
@@ -5342,7 +5391,7 @@
         "nodes",
         "interface-node"
       ],
-      "line": 5582,
+      "line": 5623,
       "title": "The removeChild(child) method steps are to return the result of pre-removing child from this.",
       "steps": [],
       "hash": "e6298afe7f16fdba"
@@ -5355,8 +5404,8 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5802,
-      "title": "To create a document that implements an interface interface, given a realm realm:",
+      "line": 5843,
+      "title": "To create a document that implements interface (an interface), given realm (a realm):",
       "steps": [
         {
           "n": "1",
@@ -5369,7 +5418,7 @@
           "text": "Return a new node that implements interface, in realm."
         }
       ],
-      "hash": "f6275ef16488da55"
+      "hash": "4d3d26fe7e0ec533"
     },
     {
       "key": "dom-document-document",
@@ -5379,7 +5428,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5841,
+      "line": 5882,
       "title": "The new Document() constructor steps are to set this's origin to the origin of current global object's associated Document. [[!HTML]]",
       "steps": [],
       "hash": "58e38c4b37f64dbb"
@@ -5392,7 +5441,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5848,
+      "line": 5889,
       "title": "The implementation getter steps are to return the DOMImplementation object that is associated with this.",
       "steps": [],
       "hash": "834ad9229e2cf8e0"
@@ -5405,7 +5454,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5852,
+      "line": 5893,
       "title": "The URL and documentURI getter steps are to return this's URL, serialized.",
       "steps": [],
       "hash": "034263d5c09424f7"
@@ -5418,7 +5467,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5852,
+      "line": 5893,
       "title": "The URL and documentURI getter steps are to return this's URL, serialized.",
       "steps": [],
       "hash": "034263d5c09424f7"
@@ -5431,7 +5480,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5856,
+      "line": 5897,
       "title": "The compatMode getter steps are to return \"BackCompat\" if this's mode is \"quirks\"; otherwise \"CSS1Compat\".",
       "steps": [],
       "hash": "b7a14a6f4bb4151d"
@@ -5444,7 +5493,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5860,
+      "line": 5901,
       "title": "The characterSet, charset, and inputEncoding getter steps are to return this's encoding's name.",
       "steps": [],
       "hash": "3e57d90dc8d1fbd9"
@@ -5457,7 +5506,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5860,
+      "line": 5901,
       "title": "The characterSet, charset, and inputEncoding getter steps are to return this's encoding's name.",
       "steps": [],
       "hash": "3e57d90dc8d1fbd9"
@@ -5470,7 +5519,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5860,
+      "line": 5901,
       "title": "The characterSet, charset, and inputEncoding getter steps are to return this's encoding's name.",
       "steps": [],
       "hash": "3e57d90dc8d1fbd9"
@@ -5483,7 +5532,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5865,
+      "line": 5906,
       "title": "The contentType getter steps are to return this's content type.",
       "steps": [],
       "hash": "9ca1d93a0933a4e4"
@@ -5496,7 +5545,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5915,
+      "line": 5956,
       "title": "The doctype getter steps are to return the child of this that is a doctype; otherwise null.",
       "steps": [],
       "hash": "8049fefd5b669dc1"
@@ -5509,7 +5558,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5918,
+      "line": 5959,
       "title": "The documentElement getter steps are to return this's document element.",
       "steps": [],
       "hash": "ffef4fb3d1a64ca9"
@@ -5522,7 +5571,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5921,
+      "line": 5962,
       "title": "The getElementsByTagName(qualifiedName) method steps are to return the list of elements with qualified name qualifiedName for this.",
       "steps": [],
       "hash": "9c713ee2c3259963"
@@ -5535,7 +5584,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5932,
+      "line": 5973,
       "title": "The getElementsByTagNameNS(namespace, localName) method steps are to return the list of elements with namespace namespace and local name localName for this.",
       "steps": [],
       "hash": "42c03e9feb259a62"
@@ -5548,7 +5597,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 5937,
+      "line": 5978,
       "title": "The getElementsByClassName(classNames) method steps are to return the list of elements with class names classNames for this.",
       "steps": [],
       "hash": "44ef25f7443bdf16"
@@ -5561,7 +5610,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6067,
+      "line": 6108,
       "title": "The createElement(localName, options) method steps are:",
       "steps": [
         {
@@ -5600,7 +5649,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6091,
+      "line": 6132,
       "title": "The internal createElementNS steps, given document, namespace, qualifiedName, and options, are as follows:",
       "steps": [
         {
@@ -5629,7 +5678,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6109,
+      "line": 6150,
       "title": "The createElementNS(namespace, qualifiedName, options) method steps are to return the result of running the internal createElementNS steps, given this, namespac",
       "steps": [],
       "hash": "38dbea7181b4294f"
@@ -5642,8 +5691,8 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6117,
-      "title": "To flatten element creation options, given a string or ElementCreationOptions dictionary options and a document document:",
+      "line": 6158,
+      "title": "To flatten element creation options, given options (a string or an ElementCreationOptions dictionary) and document (a document):",
       "steps": [
         {
           "n": "1",
@@ -5691,7 +5740,7 @@
           "text": "Return registry and is."
         }
       ],
-      "hash": "30259183eca370c9"
+      "hash": "40d443cd92d718ed"
     },
     {
       "key": "dom-document-createdocumentfragment",
@@ -5701,7 +5750,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6158,
+      "line": 6199,
       "title": "The createDocumentFragment() method steps are to return the result of creating a document fragment given this.",
       "steps": [],
       "hash": "f018e1ffd0f5bcbb"
@@ -5714,7 +5763,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6161,
+      "line": 6202,
       "title": "The createTextNode(data) method steps are to return the result of creating a text node given this and data.",
       "steps": [],
       "hash": "f0aee6bbfa404c1b"
@@ -5727,7 +5776,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6164,
+      "line": 6205,
       "title": "The createCDATASection(data) method steps are:",
       "steps": [
         {
@@ -5756,7 +5805,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6178,
+      "line": 6219,
       "title": "The createComment(data) method steps are to return the result of creating a comment node given this and data.",
       "steps": [],
       "hash": "def76cac06247cc1"
@@ -5769,7 +5818,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6181,
+      "line": 6222,
       "title": "The createProcessingInstruction(target, data) method steps are to return the result of creating a processing instruction node given this, target, and data.",
       "steps": [],
       "hash": "287ef5e74bcbfff4"
@@ -5782,7 +5831,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6211,
+      "line": 6252,
       "title": "The importNode(node, options) method steps are:",
       "steps": [
         {
@@ -5846,7 +5895,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6250,
+      "line": 6291,
       "title": "Specifications may define adopting steps for all or some nodes. The algorithm is passed node and oldDocument, as indicated in the adopt algorithm.",
       "steps": [],
       "hash": "81844eb37458fd6e"
@@ -5859,8 +5908,8 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6257,
-      "title": "To adopt a node node into a document document:",
+      "line": 6298,
+      "title": "To adopt node (a node) into document (a document):",
       "steps": [
         {
           "n": "1",
@@ -5899,8 +5948,8 @@
         },
         {
           "n": "3.3.2",
-          "hash": "8daed203dcf4f3bf",
-          "text": "If inclusiveDescendant's custom element registry is null or inclusiveDescendant's custom element registry's is scoped is false:"
+          "hash": "2f144ac361bb9945",
+          "text": "If any of the following are true: inclusiveDescendant's custom element registry is null and inclusiveDescendant's keep custom element registry null is false; or"
         },
         {
           "n": "3.3.2.1",
@@ -5933,7 +5982,7 @@
           "text": "Run the adopting steps with inclusiveDescendant and oldDocument."
         }
       ],
-      "hash": "e0ffee67b04bf9b0"
+      "hash": "1669912aa4daf4b4"
     },
     {
       "key": "dom-document-adoptnode",
@@ -5943,7 +5992,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6333,
+      "line": 6383,
       "title": "The adoptNode(node) method steps are:",
       "steps": [
         {
@@ -5977,7 +6026,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6366,
+      "line": 6416,
       "title": "The createAttribute(localName) method steps are:",
       "steps": [
         {
@@ -6006,7 +6055,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6379,
+      "line": 6429,
       "title": "The createAttributeNS(namespace, qualifiedName) method steps are:",
       "steps": [
         {
@@ -6030,7 +6079,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6394,
+      "line": 6444,
       "title": "The createEvent(interface) method steps are:",
       "steps": [
         {
@@ -6094,7 +6143,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6462,
+      "line": 6512,
       "title": "The createRange() method steps are to return a new Range object with (this, 0) as its start and end.",
       "steps": [],
       "hash": "2ddff1e212407467"
@@ -6107,7 +6156,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6469,
+      "line": 6519,
       "title": "The createNodeIterator(root, whatToShow, filter) method steps are:",
       "steps": [
         {
@@ -6151,7 +6200,7 @@
         "nodes",
         "interface-document"
       ],
-      "line": 6487,
+      "line": 6537,
       "title": "The createTreeWalker(root, whatToShow, filter) method steps are:",
       "steps": [
         {
@@ -6191,7 +6240,7 @@
         "interface-document",
         "interface-domimplementation"
       ],
-      "line": 6553,
+      "line": 6603,
       "title": "The createDocumentType(name, publicId, systemId) method steps are:",
       "steps": [
         {
@@ -6216,7 +6265,7 @@
         "interface-document",
         "interface-domimplementation"
       ],
-      "line": 6565,
+      "line": 6615,
       "title": "The createDocument(namespace, qualifiedName, doctype) method steps are:",
       "steps": [
         {
@@ -6271,7 +6320,7 @@
         "interface-document",
         "interface-domimplementation"
       ],
-      "line": 6603,
+      "line": 6653,
       "title": "The createHTMLDocument(title) method steps are:",
       "steps": [
         {
@@ -6351,7 +6400,7 @@
         "interface-document",
         "interface-domimplementation"
       ],
-      "line": 6647,
+      "line": 6697,
       "title": "The hasFeature() method steps are to return true.",
       "steps": [],
       "hash": "0aca519a275a8f78"
@@ -6364,8 +6413,8 @@
         "nodes",
         "interface-documenttype"
       ],
-      "line": 6677,
-      "title": "To create a doctype given a document document, a string name, and optionally a string publicId (default the empty string) and a string systemId (default the emp",
+      "line": 6727,
+      "title": "To create a doctype given document (a document), name (a string), publicId (a string) with default the empty string, and systemId (a string) with default the em",
       "steps": [
         {
           "n": "1",
@@ -6383,7 +6432,7 @@
           "text": "Return doctype."
         }
       ],
-      "hash": "8e1c3ce7238999da"
+      "hash": "3aaec50f99649398"
     },
     {
       "key": "dom-documenttype-name",
@@ -6393,7 +6442,7 @@
         "nodes",
         "interface-documenttype"
       ],
-      "line": 6692,
+      "line": 6742,
       "title": "The name getter steps are to return this's name.",
       "steps": [],
       "hash": "79ea65e17832c381"
@@ -6406,7 +6455,7 @@
         "nodes",
         "interface-documenttype"
       ],
-      "line": 6695,
+      "line": 6745,
       "title": "The publicId getter steps are to return this's public ID.",
       "steps": [],
       "hash": "abb60754d9623b7f"
@@ -6419,7 +6468,7 @@
         "nodes",
         "interface-documenttype"
       ],
-      "line": 6698,
+      "line": 6748,
       "title": "The systemId getter steps are to return this's system ID.",
       "steps": [],
       "hash": "b4d151a8439ad74f"
@@ -6432,7 +6481,7 @@
         "nodes",
         "interface-documentfragment"
       ],
-      "line": 6719,
+      "line": 6769,
       "title": "An exclusive DocumentFragment node is a DocumentFragment node that is not a ShadowRoot node.",
       "steps": [],
       "hash": "ab54551d9f2fed0b"
@@ -6445,7 +6494,7 @@
         "nodes",
         "interface-documentfragment"
       ],
-      "line": 6728,
+      "line": 6778,
       "title": "An object A is a host-including inclusive ancestor of an object B, if either A is an inclusive ancestor of B, or if B's root has a non-null host and A is a host",
       "steps": [],
       "hash": "49979e150dbfa62d"
@@ -6458,10 +6507,10 @@
         "nodes",
         "interface-documentfragment"
       ],
-      "line": 6741,
-      "title": "To create a document fragment given a document document: return the result of creating a node that implements DocumentFragment, given document.",
+      "line": 6791,
+      "title": "To create a document fragment given document (a document): return the result of creating a node that implements DocumentFragment, given document.",
       "steps": [],
-      "hash": "565ee337d82b7579"
+      "hash": "35849e03b543a6b6"
     },
     {
       "key": "dom-documentfragment-documentfragment",
@@ -6471,7 +6520,7 @@
         "nodes",
         "interface-documentfragment"
       ],
-      "line": 6747,
+      "line": 6797,
       "title": "The new DocumentFragment() constructor steps are to set this's node document to current global object's associated Document.",
       "steps": [],
       "hash": "9864225c21188932"
@@ -6484,7 +6533,7 @@
         "nodes",
         "interface-shadowroot"
       ],
-      "line": 6822,
+      "line": 6872,
       "title": "The mode getter steps are to return this's mode.",
       "steps": [],
       "hash": "18c5a86a08f96f3f"
@@ -6497,7 +6546,7 @@
         "nodes",
         "interface-shadowroot"
       ],
-      "line": 6825,
+      "line": 6875,
       "title": "The delegatesFocus getter steps are to return this's delegates focus.",
       "steps": [],
       "hash": "d1cefe5c457eb9d5"
@@ -6510,7 +6559,7 @@
         "nodes",
         "interface-shadowroot"
       ],
-      "line": 6828,
+      "line": 6878,
       "title": "The serializable getter steps are to return this's serializable.",
       "steps": [],
       "hash": "3951aeb97fe78ad6"
@@ -6523,7 +6572,7 @@
         "nodes",
         "interface-shadowroot"
       ],
-      "line": 6831,
+      "line": 6881,
       "title": "The slotAssignment getter steps are to return this's slot assignment.",
       "steps": [],
       "hash": "2feaeb99bcd4da72"
@@ -6536,7 +6585,7 @@
         "nodes",
         "interface-shadowroot"
       ],
-      "line": 6834,
+      "line": 6884,
       "title": "The clonable getter steps are to return this's clonable.",
       "steps": [],
       "hash": "ffe81548c2e29472"
@@ -6549,7 +6598,7 @@
         "nodes",
         "interface-shadowroot"
       ],
-      "line": 6837,
+      "line": 6887,
       "title": "The host getter steps are to return this's host.",
       "steps": [],
       "hash": "9c1384f7fef77d7b"
@@ -6562,8 +6611,8 @@
         "nodes",
         "interface-shadowroot"
       ],
-      "line": 6894,
-      "title": "To retarget an object A against an object B, repeat these steps until they return an object:",
+      "line": 6944,
+      "title": "To retarget A (an object) against B (an object), repeat these steps until they return an object:",
       "steps": [
         {
           "n": "1",
@@ -6576,7 +6625,7 @@
           "text": "Set A to A's root's host."
         }
       ],
-      "hash": "377c414a2a5cdacf"
+      "hash": "9c30d7b815ce7fc4"
     },
     {
       "key": "element-html-uppercased-qualified-name",
@@ -6586,7 +6635,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7072,
+      "line": 7131,
       "title": "An element's HTML-uppercased qualified name is the return value of these steps:",
       "steps": [
         {
@@ -6615,8 +6664,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7089,
-      "title": "To create an element, given a document document, string localName, string-or-null namespace, and optionally a string-or-null prefix (default null), string-or-nu",
+      "line": 7148,
+      "title": "To create an element, given document (a document), localName (a string), namespace (a string or null), prefix (a string or null) with default null, is (a string",
       "steps": [
         {
           "n": "1",
@@ -6819,7 +6868,7 @@
           "text": "Return result."
         }
       ],
-      "hash": "6e05d699240cd17a"
+      "hash": "8771191cbce5eefb"
     },
     {
       "key": "create-an-element-internal",
@@ -6829,8 +6878,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7287,
-      "title": "To create an element internal given a document document, an interface interface a string localName, a string-or-null namespace, a string-or-null prefix, a strin",
+      "line": 7347,
+      "title": "To create an element internal given document (a document), interface (an interface), localName (a string), namespace (a string or null), prefix (a string or nul",
       "steps": [
         {
           "n": "1",
@@ -6853,7 +6902,7 @@
           "text": "Return element."
         }
       ],
-      "hash": "750657a73a6c7d47"
+      "hash": "8ccb5e8feab78dc2"
     },
     {
       "key": "handle-attribute-changes",
@@ -6863,8 +6912,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7324,
-      "title": "To handle attribute changes for an attribute attribute with element, oldValue, and newValue, run these steps:",
+      "line": 7384,
+      "title": "To handle attribute changes for attribute (an attribute) given element, oldValue, and newValue:",
       "steps": [
         {
           "n": "1",
@@ -6882,7 +6931,7 @@
           "text": "Run the attribute change steps with element, attribute's local name, oldValue, newValue, and attribute's namespace."
         }
       ],
-      "hash": "6f897ebb4603e11b"
+      "hash": "377a7516614f7525"
     },
     {
       "key": "concept-element-attributes-change",
@@ -6892,8 +6941,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7343,
-      "title": "To change an attribute attribute to value:",
+      "line": 7403,
+      "title": "To change attribute (an attribute) to value:",
       "steps": [
         {
           "n": "1",
@@ -6911,7 +6960,7 @@
           "text": "Handle attribute changes for attribute with attribute's element, oldValue, and value."
         }
       ],
-      "hash": "a63ea44a490b88a3"
+      "hash": "6c2e4f6bc600d201"
     },
     {
       "key": "concept-element-attributes-append",
@@ -6921,8 +6970,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7357,
-      "title": "To append an attribute attribute to an element element:",
+      "line": 7417,
+      "title": "To append attribute (an attribute) to element (an element):",
       "steps": [
         {
           "n": "1",
@@ -6945,7 +6994,7 @@
           "text": "Handle attribute changes for attribute with element, null, and attribute's value."
         }
       ],
-      "hash": "0719cdbbcba1d6d7"
+      "hash": "b0ebdb1f722bfeaf"
     },
     {
       "key": "concept-element-attributes-remove",
@@ -6955,8 +7004,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7375,
-      "title": "To remove an attribute attribute:",
+      "line": 7435,
+      "title": "To remove attribute (an attribute):",
       "steps": [
         {
           "n": "1",
@@ -6979,7 +7028,7 @@
           "text": "Handle attribute changes for attribute with element, attribute's value, and null."
         }
       ],
-      "hash": "b4703f6af8fa5c86"
+      "hash": "701a7e86501362ba"
     },
     {
       "key": "concept-element-attributes-replace",
@@ -6989,8 +7038,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7392,
-      "title": "To replace an attribute oldAttribute with an attribute newAttribute:",
+      "line": 7452,
+      "title": "To replace oldAttribute (an attribute) with newAttribute (an attribute):",
       "steps": [
         {
           "n": "1",
@@ -7023,7 +7072,7 @@
           "text": "Handle attribute changes for oldAttribute with element, oldAttribute's value, and newAttribute's value."
         }
       ],
-      "hash": "6ca64a1f740c7f83"
+      "hash": "6c1fbac3655d9767"
     },
     {
       "key": "concept-element-attributes-get-by-name",
@@ -7033,8 +7082,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7417,
-      "title": "To get an attribute by name given a string qualifiedName and an element element:",
+      "line": 7477,
+      "title": "To get an attribute by name given qualifiedName (a string) and element (an element):",
       "steps": [
         {
           "n": "1",
@@ -7047,7 +7096,7 @@
           "text": "Return the first attribute in element's attribute list whose qualified name is qualifiedName; otherwise null."
         }
       ],
-      "hash": "3b48363cb2d4e31b"
+      "hash": "82d1a41ee1bc63e1"
     },
     {
       "key": "concept-element-attributes-get-by-namespace",
@@ -7057,8 +7106,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7431,
-      "title": "To get an attribute by namespace and local name given null or a string namespace, a string localName, and an element element:",
+      "line": 7491,
+      "title": "To get an attribute by namespace and local name given namespace (null or a string), localName (a string), and element (an element):",
       "steps": [
         {
           "n": "1",
@@ -7071,7 +7120,7 @@
           "text": "Return the attribute in element's attribute list whose namespace is namespace and local name is localName, if any; otherwise null."
         }
       ],
-      "hash": "49abb9eeb2e3c0a2"
+      "hash": "eab049bbcad925b6"
     },
     {
       "key": "concept-element-attributes-get-value",
@@ -7081,8 +7130,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7446,
-      "title": "To get an attribute value given an element element, a string localName, and an optional null or string namespace (default null):",
+      "line": 7506,
+      "title": "To get an attribute value given element (an element), localName (a string), and namespace (null or a string) with default null:",
       "steps": [
         {
           "n": "1",
@@ -7100,7 +7149,7 @@
           "text": "Return attr's value."
         }
       ],
-      "hash": "67e3f0d7ac5daf75"
+      "hash": "04e48046ada4eb1a"
     },
     {
       "key": "concept-element-attributes-set",
@@ -7110,8 +7159,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7462,
-      "title": "To set an attribute given an attribute attr and an element element:",
+      "line": 7522,
+      "title": "To set an attribute given attr (an attribute) and element (an element):",
       "steps": [
         {
           "n": "1",
@@ -7154,7 +7203,7 @@
           "text": "Return oldAttr."
         }
       ],
-      "hash": "78f735740393b954"
+      "hash": "8b361c4ac76c9401"
     },
     {
       "key": "concept-element-attributes-set-value",
@@ -7164,8 +7213,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7493,
-      "title": "To set an attribute value given an element element, a string localName, a string value, an optional null or string prefix (default null), and an optional null o",
+      "line": 7553,
+      "title": "To set an attribute value given element (an element), localName (a string), value (a string), prefix (null or a string) with default null, and namespace (null o",
       "steps": [
         {
           "n": "1",
@@ -7183,7 +7232,7 @@
           "text": "Change attribute to value."
         }
       ],
-      "hash": "a2f2a249c7db4e6a"
+      "hash": "35464e2886a28682"
     },
     {
       "key": "concept-element-attributes-remove-by-name",
@@ -7193,8 +7242,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7513,
-      "title": "To remove an attribute by name given a string qualifiedName and an element element:",
+      "line": 7573,
+      "title": "To remove an attribute by name given qualifiedName (a string) and element (an element):",
       "steps": [
         {
           "n": "1",
@@ -7212,7 +7261,7 @@
           "text": "Return attr."
         }
       ],
-      "hash": "2ba9cc6f14f2887e"
+      "hash": "e4208f0558f443e7"
     },
     {
       "key": "concept-element-attributes-remove-by-namespace",
@@ -7222,8 +7271,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7528,
-      "title": "To remove an attribute by namespace and local name given null or a string namespace, a string localName, and an element element:",
+      "line": 7588,
+      "title": "To remove an attribute by namespace and local name given namespace (null or a string), localName (a string), and element (an element):",
       "steps": [
         {
           "n": "1",
@@ -7241,7 +7290,7 @@
           "text": "Return attr."
         }
       ],
-      "hash": "ac298313562bc757"
+      "hash": "e9cabab6de748f5e"
     },
     {
       "key": "dom-element-namespaceuri",
@@ -7251,7 +7300,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7586,
+      "line": 7646,
       "title": "The namespaceURI getter steps are to return this's namespace.",
       "steps": [],
       "hash": "adf59976f64459ee"
@@ -7264,7 +7313,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7589,
+      "line": 7649,
       "title": "The prefix getter steps are to return this's namespace prefix.",
       "steps": [],
       "hash": "293384021c4425d8"
@@ -7277,7 +7326,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7592,
+      "line": 7652,
       "title": "The localName getter steps are to return this's local name.",
       "steps": [],
       "hash": "0f4552eb0cb8901b"
@@ -7290,7 +7339,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7595,
+      "line": 7655,
       "title": "The tagName getter steps are to return this's HTML-uppercased qualified name.",
       "steps": [],
       "hash": "94dfab88d5b738df"
@@ -7303,7 +7352,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7618,
+      "line": 7678,
       "title": "IDL attributes that are defined to reflect a string name, must have these getter and setter steps:",
       "steps": [],
       "hash": "0491b00a6548213f"
@@ -7316,7 +7365,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7636,
+      "line": 7696,
       "title": "The classList getter steps are to return a DOMTokenList object whose associated element is this and whose associated attribute's local name is class. The token ",
       "steps": [],
       "hash": "4a7801c0c1d388ad"
@@ -7329,7 +7378,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7703,
+      "line": 7763,
       "title": "The hasAttributes() method steps are to return false if this's attribute list is empty; otherwise true.",
       "steps": [],
       "hash": "b8f477653c5232fd"
@@ -7342,7 +7391,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7708,
+      "line": 7768,
       "title": "The attributes getter steps are to return the associated NamedNodeMap.",
       "steps": [],
       "hash": "494313abaaf2c952"
@@ -7355,7 +7404,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7713,
+      "line": 7773,
       "title": "The getAttributeNames() method steps are to return the qualified names of the attributes in this's attribute list, in order; otherwise a new list.",
       "steps": [],
       "hash": "cba076c8b36caf50"
@@ -7368,7 +7417,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7722,
+      "line": 7782,
       "title": "The getAttribute(qualifiedName) method steps are:",
       "steps": [
         {
@@ -7397,7 +7446,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7737,
+      "line": 7797,
       "title": "The getAttributeNS(namespace, localName) method steps are:",
       "steps": [
         {
@@ -7426,7 +7475,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7753,
+      "line": 7813,
       "title": "The setAttribute(qualifiedName, value) method steps are:",
       "steps": [
         {
@@ -7475,7 +7524,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7790,
+      "line": 7850,
       "title": "The setAttributeNS(namespace, qualifiedName, value) method steps are:",
       "steps": [
         {
@@ -7504,7 +7553,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7809,
+      "line": 7869,
       "title": "The removeAttribute(qualifiedName) method steps are to remove an attribute given qualifiedName and this, and then return undefined.",
       "steps": [],
       "hash": "5ad514a643179bb8"
@@ -7517,7 +7566,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7816,
+      "line": 7876,
       "title": "The removeAttributeNS(namespace, localName) method steps are to remove an attribute given namespace, localName, and this, and then return undefined.",
       "steps": [],
       "hash": "ca551ca3c66929db"
@@ -7530,7 +7579,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7823,
+      "line": 7883,
       "title": "The hasAttribute(qualifiedName) method steps are:",
       "steps": [
         {
@@ -7554,7 +7603,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7837,
+      "line": 7897,
       "title": "The toggleAttribute(qualifiedName, force) method steps are:",
       "steps": [
         {
@@ -7608,7 +7657,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7878,
+      "line": 7938,
       "title": "The hasAttributeNS(namespace, localName) method steps are:",
       "steps": [
         {
@@ -7632,7 +7681,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7894,
+      "line": 7954,
       "title": "The getAttributeNode(qualifiedName) method steps are to return the result of getting an attribute given qualifiedName and this.",
       "steps": [],
       "hash": "9e72ff5f50f38411"
@@ -7645,7 +7694,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7900,
+      "line": 7960,
       "title": "The getAttributeNodeNS(namespace, localName) method steps are to return the result of getting an attribute given namespace, localName, and this.",
       "steps": [],
       "hash": "5daf20a9d30938a3"
@@ -7658,7 +7707,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7908,
+      "line": 7968,
       "title": "The setAttributeNode(attr) and setAttributeNodeNS(attr) methods steps are to return the result of setting an attribute given attr and this.",
       "steps": [],
       "hash": "85bc9771721d21a7"
@@ -7671,7 +7720,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7915,
+      "line": 7975,
       "title": "The removeAttributeNode(attr) method steps are:",
       "steps": [
         {
@@ -7700,7 +7749,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7967,
+      "line": 8027,
       "title": "The attachShadow(init) method steps are:",
       "steps": [
         {
@@ -7739,8 +7788,8 @@
         "nodes",
         "interface-element"
       ],
-      "line": 7993,
-      "title": "To attach a shadow root, given an element element, a string mode, a boolean delegatesFocus, a boolean serializable, a string slotAssignment, a boolean clonable,",
+      "line": 8053,
+      "title": "To attach a shadow root, given element (an element), mode (a string), delegatesFocus (a boolean), serializable (a boolean), slotAssignment (a string), clonable ",
       "steps": [
         {
           "n": "1",
@@ -7853,7 +7902,7 @@
           "text": "Set element's shadow root to shadow."
         }
       ],
-      "hash": "9be0dbd7e1a03984"
+      "hash": "6524bad94b86ef94"
     },
     {
       "key": "dom-element-shadowroot",
@@ -7863,7 +7912,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8076,
+      "line": 8136,
       "title": "The shadowRoot getter steps are:",
       "steps": [
         {
@@ -7892,7 +7941,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8096,
+      "line": 8156,
       "title": "The customElementRegistry getter steps are to return this's custom element registry.",
       "steps": [],
       "hash": "8e68be94d138c242"
@@ -7905,7 +7954,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8114,
+      "line": 8174,
       "title": "The closest(selectors) method steps are:",
       "steps": [
         {
@@ -7944,7 +7993,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8135,
+      "line": 8195,
       "title": "The matches(selectors) and webkitMatchesSelector(selectors) method steps are:",
       "steps": [
         {
@@ -7973,7 +8022,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8135,
+      "line": 8195,
       "title": "The matches(selectors) and webkitMatchesSelector(selectors) method steps are:",
       "steps": [
         {
@@ -8002,7 +8051,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8154,
+      "line": 8214,
       "title": "The getElementsByTagName(qualifiedName) method steps are to return the list of elements with qualified name qualifiedName for this.",
       "steps": [],
       "hash": "15cca1660c2a1142"
@@ -8015,7 +8064,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8158,
+      "line": 8218,
       "title": "The getElementsByTagNameNS(namespace, localName) method steps are to return the list of elements with namespace namespace and local name localName for this.",
       "steps": [],
       "hash": "cfbca458bd654f00"
@@ -8028,7 +8077,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8163,
+      "line": 8223,
       "title": "The getElementsByClassName(classNames) method steps are to return the list of elements with class names classNames for this.",
       "steps": [],
       "hash": "bcbdafc393fa810a"
@@ -8041,10 +8090,10 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8169,
-      "title": "To insert adjacent, given an element element, string where, and a node node, run the steps associated with the first ASCII case-insensitive match for where:",
+      "line": 8229,
+      "title": "To insert adjacent, given element (an element), where (a string), and node (a node), run the steps associated with the first ASCII case-insensitive match for wh",
       "steps": [],
-      "hash": "766b928918bb422d"
+      "hash": "e891687a18bfa714"
     },
     {
       "key": "dom-element-insertadjacentelement",
@@ -8054,7 +8103,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8200,
+      "line": 8260,
       "title": "The insertAdjacentElement(where, element) method steps are to return the result of running insert adjacent, give this, where, and element.",
       "steps": [],
       "hash": "d66d803a867aa784"
@@ -8067,7 +8116,7 @@
         "nodes",
         "interface-element"
       ],
-      "line": 8205,
+      "line": 8265,
       "title": "The insertAdjacentText(where, data) method steps are:",
       "steps": [
         {
@@ -8092,7 +8141,7 @@
         "interface-element",
         "interface-namednodemap"
       ],
-      "line": 8252,
+      "line": 8312,
       "title": "The length getter steps are to return the attribute list's size.",
       "steps": [],
       "hash": "9eda2093f9c7f27a"
@@ -8106,7 +8155,7 @@
         "interface-element",
         "interface-namednodemap"
       ],
-      "line": 8255,
+      "line": 8315,
       "title": "The item(index) method steps are:",
       "steps": [
         {
@@ -8131,7 +8180,7 @@
         "interface-element",
         "interface-namednodemap"
       ],
-      "line": 8264,
+      "line": 8324,
       "title": "A NamedNodeMap object's supported property names are the return value of running these steps:",
       "steps": [
         {
@@ -8171,7 +8220,7 @@
         "interface-element",
         "interface-namednodemap"
       ],
-      "line": 8290,
+      "line": 8350,
       "title": "The getNamedItem(qualifiedName) method steps are to return the result of getting an attribute given qualifiedName and element.",
       "steps": [],
       "hash": "3d41053ec7fdc30f"
@@ -8185,7 +8234,7 @@
         "interface-element",
         "interface-namednodemap"
       ],
-      "line": 8294,
+      "line": 8354,
       "title": "The getNamedItemNS(namespace, localName) method steps are to return the result of getting an attribute given namespace, localName, and element.",
       "steps": [],
       "hash": "abe3800da06dad87"
@@ -8199,7 +8248,7 @@
         "interface-element",
         "interface-namednodemap"
       ],
-      "line": 8300,
+      "line": 8360,
       "title": "The setNamedItem(attr) and setNamedItemNS(attr) method steps are to return the result of setting an attribute given attr and element.",
       "steps": [],
       "hash": "c82a30fba045f4e7"
@@ -8213,7 +8262,7 @@
         "interface-element",
         "interface-namednodemap"
       ],
-      "line": 8300,
+      "line": 8360,
       "title": "The setNamedItem(attr) and setNamedItemNS(attr) method steps are to return the result of setting an attribute given attr and element.",
       "steps": [],
       "hash": "c82a30fba045f4e7"
@@ -8227,7 +8276,7 @@
         "interface-element",
         "interface-namednodemap"
       ],
-      "line": 8305,
+      "line": 8365,
       "title": "The removeNamedItem(qualifiedName) method steps are:",
       "steps": [
         {
@@ -8257,7 +8306,7 @@
         "interface-element",
         "interface-namednodemap"
       ],
-      "line": 8319,
+      "line": 8379,
       "title": "The removeNamedItemNS(namespace, localName) method steps are:",
       "steps": [
         {
@@ -8287,8 +8336,8 @@
         "interface-element",
         "interface-attr"
       ],
-      "line": 8374,
-      "title": "To create an attribute given a document document, a string localName, and optionally a string-or-null namespace (default null), a string-or-null prefix (default",
+      "line": 8434,
+      "title": "To create an attribute given document (a document), localName (a string), namespace (a string or null) with default null, prefix (a string or null) with default",
       "steps": [
         {
           "n": "1",
@@ -8306,7 +8355,7 @@
           "text": "Return attribute."
         }
       ],
-      "hash": "2466d56e43b24d09"
+      "hash": "d28f8d11ac0aaca7"
     },
     {
       "key": "dom-attr-namespaceuri",
@@ -8317,7 +8366,7 @@
         "interface-element",
         "interface-attr"
       ],
-      "line": 8402,
+      "line": 8462,
       "title": "The namespaceURI getter steps are to return this's namespace.",
       "steps": [],
       "hash": "a63cc35a9dfe2aac"
@@ -8331,7 +8380,7 @@
         "interface-element",
         "interface-attr"
       ],
-      "line": 8405,
+      "line": 8465,
       "title": "The prefix getter steps are to return this's namespace prefix.",
       "steps": [],
       "hash": "0ede762cc2c9342c"
@@ -8345,7 +8394,7 @@
         "interface-element",
         "interface-attr"
       ],
-      "line": 8408,
+      "line": 8468,
       "title": "The localName getter steps are to return this's local name.",
       "steps": [],
       "hash": "d2326d5422198d46"
@@ -8359,7 +8408,7 @@
         "interface-element",
         "interface-attr"
       ],
-      "line": 8411,
+      "line": 8471,
       "title": "The name getter steps are to return this's qualified name.",
       "steps": [],
       "hash": "bef2f00cc560d051"
@@ -8373,7 +8422,7 @@
         "interface-element",
         "interface-attr"
       ],
-      "line": 8414,
+      "line": 8474,
       "title": "The value getter steps are to return this's value.",
       "steps": [],
       "hash": "2ec7521c778b01d2"
@@ -8387,8 +8436,8 @@
         "interface-element",
         "interface-attr"
       ],
-      "line": 8417,
-      "title": "To set an existing attribute value, given an attribute attribute and string value, run these steps:",
+      "line": 8477,
+      "title": "To set an existing attribute value, given attribute (an attribute) and value (a string):",
       "steps": [
         {
           "n": "1",
@@ -8416,7 +8465,7 @@
           "text": "Change attribute to verifiedValue."
         }
       ],
-      "hash": "eccdb74a4784f444"
+      "hash": "e9f53a12929a667c"
     },
     {
       "key": "dom-attr-value/setter",
@@ -8427,7 +8476,7 @@
         "interface-element",
         "interface-attr"
       ],
-      "line": 8437,
+      "line": 8497,
       "title": "The value setter steps are to set an existing attribute value with this and the given value.",
       "steps": [],
       "hash": "536dfc0a9982e094"
@@ -8441,7 +8490,7 @@
         "interface-element",
         "interface-attr"
       ],
-      "line": 8442,
+      "line": 8502,
       "title": "The ownerElement getter steps are to return this's element.",
       "steps": [],
       "hash": "80eb00aa122dc91c"
@@ -8455,7 +8504,7 @@
         "interface-element",
         "interface-attr"
       ],
-      "line": 8447,
+      "line": 8507,
       "title": "The specified getter steps are to return true.",
       "steps": [],
       "hash": "069a9e4c4634857e"
@@ -8468,8 +8517,8 @@
         "nodes",
         "interface-characterdata"
       ],
-      "line": 8472,
-      "title": "To replace data of a node node with an integer offset, integer count, string data, and an optional boolean piAttributesAlreadyUpdated (default false):",
+      "line": 8532,
+      "title": "To replace data of node (a node) given offset (an integer), count (an integer), data (a string), and piAttributesAlreadyUpdated (a boolean) with default false:",
       "steps": [
         {
           "n": "1",
@@ -8537,7 +8586,7 @@
           "text": "If node's parent is non-null, then run the children changed steps for node's parent."
         }
       ],
-      "hash": "176542b358f5f608"
+      "hash": "1a5bcd36e17df39f"
     },
     {
       "key": "concept-cd-substring",
@@ -8547,8 +8596,8 @@
         "nodes",
         "interface-characterdata"
       ],
-      "line": 8551,
-      "title": "To substring data of a node node with an integer offset and integer count:",
+      "line": 8611,
+      "title": "To substring data of node (a node) given offset (an integer) and count (an integer):",
       "steps": [
         {
           "n": "1",
@@ -8571,7 +8620,7 @@
           "text": "Return a string whose value is the code units from the offsetth code unit to the offset+countth code unit in node's data."
         }
       ],
-      "hash": "c1e79af534c1ca5d"
+      "hash": "2ced46ad77111275"
     },
     {
       "key": "dom-characterdata-data",
@@ -8581,7 +8630,7 @@
         "nodes",
         "interface-characterdata"
       ],
-      "line": 8573,
+      "line": 8633,
       "title": "The data getter steps are to return this's data. Its setter steps are to replace data of this with 0, this's length, and the given value.",
       "steps": [],
       "hash": "f22a29b888f01645"
@@ -8594,7 +8643,7 @@
         "nodes",
         "interface-characterdata"
       ],
-      "line": 8579,
+      "line": 8639,
       "title": "The length getter steps are to return this's length.",
       "steps": [],
       "hash": "05d11b0c96e59f42"
@@ -8607,7 +8656,7 @@
         "nodes",
         "interface-characterdata"
       ],
-      "line": 8584,
+      "line": 8644,
       "title": "The substringData(offset, count) method steps are to return the result of substringing data of this with offset and count.",
       "steps": [],
       "hash": "0d2e868719e3bd1f"
@@ -8620,7 +8669,7 @@
         "nodes",
         "interface-characterdata"
       ],
-      "line": 8591,
+      "line": 8651,
       "title": "The appendData(data) method steps are to replace data of this with this's length, 0, and data.",
       "steps": [],
       "hash": "2294e60aad19650e"
@@ -8633,7 +8682,7 @@
         "nodes",
         "interface-characterdata"
       ],
-      "line": 8597,
+      "line": 8657,
       "title": "The insertData(offset, data) method steps are to replace data of this with offset, 0, and data.",
       "steps": [],
       "hash": "cccf6df65898a5a1"
@@ -8646,7 +8695,7 @@
         "nodes",
         "interface-characterdata"
       ],
-      "line": 8604,
+      "line": 8664,
       "title": "The deleteData(offset, count) method steps are to replace data of this with offset, count, and the empty string.",
       "steps": [],
       "hash": "6cc59e741a540774"
@@ -8659,7 +8708,7 @@
         "nodes",
         "interface-characterdata"
       ],
-      "line": 8611,
+      "line": 8671,
       "title": "The replaceData(offset, count, data) method steps are to replace data of this with offset, count, and data.",
       "steps": [],
       "hash": "15d496e8805f27a6"
@@ -8672,7 +8721,7 @@
         "nodes",
         "interface-text"
       ],
-      "line": 8649,
+      "line": 8709,
       "title": "An exclusive Text node is a Text node that is not a CDATASection node.",
       "steps": [],
       "hash": "b7d66fed7a35cdb1"
@@ -8685,10 +8734,10 @@
         "nodes",
         "interface-text"
       ],
-      "line": 8654,
-      "title": "The contiguous Text nodes of a node node are node, node's previous sibling Text node, if any, and its contiguous Text nodes, and node's next sibling Text node, ",
+      "line": 8714,
+      "title": "The contiguous Text nodes of node (a node) are node, node's previous sibling Text node, if any, and its contiguous Text nodes, and node's next sibling Text node",
       "steps": [],
-      "hash": "59f763c2825bbe21"
+      "hash": "a64ef4d56a9435f6"
     },
     {
       "key": "contiguous-exclusive-text-nodes",
@@ -8698,10 +8747,10 @@
         "nodes",
         "interface-text"
       ],
-      "line": 8662,
-      "title": "The contiguous exclusive Text nodes of a node node are node, node's previous sibling exclusive Text node, if any, and its contiguous exclusive Text nodes, and n",
+      "line": 8722,
+      "title": "The contiguous exclusive Text nodes of node (a node) are node, node's previous sibling exclusive Text node, if any, and its contiguous exclusive Text nodes, and",
       "steps": [],
-      "hash": "ca8dc34fde71401c"
+      "hash": "fcb6c177e1baaacd"
     },
     {
       "key": "concept-child-text-content",
@@ -8711,10 +8760,10 @@
         "nodes",
         "interface-text"
       ],
-      "line": 8671,
-      "title": "The child text content of a node node is the concatenation of the data of all the Text node children of node, in tree order.",
+      "line": 8731,
+      "title": "The child text content of node (a node) is the concatenation of the data of all the Text node children of node, in tree order.",
       "steps": [],
-      "hash": "9e7d0d2c891d0e8f"
+      "hash": "994b3b4d8625af01"
     },
     {
       "key": "concept-descendant-text-content",
@@ -8724,10 +8773,10 @@
         "nodes",
         "interface-text"
       ],
-      "line": 8677,
-      "title": "The descendant text content of a node node is the concatenation of the data of all the Text node descendants of node, in tree order.",
+      "line": 8738,
+      "title": "The descendant text content of node (a node) is the concatenation of the data of all the Text node descendants of node, in tree order.",
       "steps": [],
-      "hash": "e1424afa5f969cbe"
+      "hash": "2926000a66d94488"
     },
     {
       "key": "create-a-text-node",
@@ -8737,8 +8786,8 @@
         "nodes",
         "interface-text"
       ],
-      "line": 8684,
-      "title": "To create a text node given a document document and a string data:",
+      "line": 8745,
+      "title": "To create a text node given document (a document) and data (a string):",
       "steps": [
         {
           "n": "1",
@@ -8756,7 +8805,7 @@
           "text": "Return text."
         }
       ],
-      "hash": "f82f72ff56634898"
+      "hash": "6244f9f2b29ec973"
     },
     {
       "key": "dom-text-text",
@@ -8766,7 +8815,7 @@
         "nodes",
         "interface-text"
       ],
-      "line": 8700,
+      "line": 8761,
       "title": "The new Text(data) constructor steps are to set this's data to data and this's node document to current global object's associated Document.",
       "steps": [],
       "hash": "86b51b3dc10e6e88"
@@ -8779,8 +8828,8 @@
         "nodes",
         "interface-text"
       ],
-      "line": 8707,
-      "title": "To split a Text node node with integer offset:",
+      "line": 8768,
+      "title": "To split node (a Text node) given offset (an integer):",
       "steps": [
         {
           "n": "1",
@@ -8853,7 +8902,7 @@
           "text": "Return newNode."
         }
       ],
-      "hash": "a26a3a571ef265ed"
+      "hash": "e2c0a808691d3e17"
     },
     {
       "key": "dom-text-splittext",
@@ -8863,7 +8912,7 @@
         "nodes",
         "interface-text"
       ],
-      "line": 8764,
+      "line": 8825,
       "title": "The splitText(offset) method steps are to split this with offset offset.",
       "steps": [],
       "hash": "7583b6c9e8c6968e"
@@ -8876,7 +8925,7 @@
         "nodes",
         "interface-text"
       ],
-      "line": 8769,
+      "line": 8830,
       "title": "The wholeText getter steps are to return the concatenation of the data of the contiguous Text nodes of this, in tree order.",
       "steps": [],
       "hash": "725e8fad1a0462a1"
@@ -8889,8 +8938,8 @@
         "nodes",
         "interface-cdatasection"
       ],
-      "line": 8783,
-      "title": "To create a CDATA section node given a document document and a string data:",
+      "line": 8844,
+      "title": "To create a CDATA section node given document (a document) and data (a string):",
       "steps": [
         {
           "n": "1",
@@ -8908,7 +8957,7 @@
           "text": "Return node."
         }
       ],
-      "hash": "17930010ee1f538a"
+      "hash": "b5bbc84cf8be3dc4"
     },
     {
       "key": "create-a-processing-instruction-node",
@@ -8918,8 +8967,8 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8860,
-      "title": "To create a processing instruction node given a document document, a string target, and a string data:",
+      "line": 8921,
+      "title": "To create a processing instruction node given document (a document), target (a string), and data (a string):",
       "steps": [
         {
           "n": "1",
@@ -8937,7 +8986,7 @@
           "text": "Return pi."
         }
       ],
-      "hash": "46fdc1f95d3b741e"
+      "hash": "036612dda40d03ec"
     },
     {
       "key": "processinginstruction-initialize",
@@ -8947,8 +8996,8 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8875,
-      "title": "To initialize a ProcessingInstruction node pi, with target and data:",
+      "line": 8936,
+      "title": "To initialize pi (a ProcessingInstruction node), given target and data:",
       "steps": [
         {
           "n": "1",
@@ -8976,7 +9025,7 @@
           "text": "Update attributes from data given pi."
         }
       ],
-      "hash": "7b768ea48f699cde"
+      "hash": "162a9981325de028"
     },
     {
       "key": "update-attributes-from-data",
@@ -8986,8 +9035,8 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8894,
-      "title": "To update attributes from data, given a ProcessingInstruction node pi:",
+      "line": 8955,
+      "title": "To update attributes from data, given pi (a ProcessingInstruction node):",
       "steps": [
         {
           "n": "1",
@@ -9010,7 +9059,7 @@
           "text": "For each pseudo-attribute pseudoAttr of result: set pi's attribute map[pseudoAttr's [=pseudo-attribute/name=]] to pseudoAttr's [=pseudo-attribute/value=]."
         }
       ],
-      "hash": "dea1d3b50d2a0066"
+      "hash": "4b6df2033bd40e35"
     },
     {
       "key": "update-data-from-attributes",
@@ -9020,8 +9069,8 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8914,
-      "title": "To update data from attributes, given a ProcessingInstruction node pi:",
+      "line": 8975,
+      "title": "To update data from attributes, given pi (a ProcessingInstruction node):",
       "steps": [
         {
           "n": "1",
@@ -9089,7 +9138,7 @@
           "text": "Replace data of pi with 0, pi's length, data, and true."
         }
       ],
-      "hash": "c47d171dcb47703b"
+      "hash": "8f912371d8a93d85"
     },
     {
       "key": "get-a-processing-instruction-attribute",
@@ -9099,10 +9148,10 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8952,
-      "title": "To get a processing instruction attribute, given a ProcessingInstruction node pi and a string name: return pi's attribute map[name] with default null.",
+      "line": 9013,
+      "title": "To get a processing instruction attribute, given pi (a ProcessingInstruction node) and name (a string): return pi's attribute map[name] with default null.",
       "steps": [],
-      "hash": "0d6237cf7bf61ae2"
+      "hash": "c5cfdea6caee81f6"
     },
     {
       "key": "dom-processinginstruction-processinginstruction",
@@ -9112,7 +9161,7 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8960,
+      "line": 9021,
       "title": "The new ProcessingInstruction(target, data) constructor steps are:",
       "steps": [
         {
@@ -9136,7 +9185,7 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8974,
+      "line": 9035,
       "title": "The target getter steps are to return this's target.",
       "steps": [],
       "hash": "f292653c447e8792"
@@ -9149,7 +9198,7 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8979,
+      "line": 9040,
       "title": "The hasAttributes() method steps are to return false if this's attribute map is empty; otherwise true.",
       "steps": [],
       "hash": "46afe192df3f5dbf"
@@ -9162,7 +9211,7 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8985,
+      "line": 9046,
       "title": "The getAttributeNames() method steps are to return the result of getting the keys of this's attribute map.",
       "steps": [],
       "hash": "e9dbc8d5a2704de6"
@@ -9175,7 +9224,7 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8991,
+      "line": 9052,
       "title": "The getAttribute(name) method steps are to return the result of getting a processing instruction attribute given this and name.",
       "steps": [],
       "hash": "5f47987a72b81a96"
@@ -9188,7 +9237,7 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 8997,
+      "line": 9058,
       "title": "The setAttribute(name, value) method steps are:",
       "steps": [
         {
@@ -9217,7 +9266,7 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 9013,
+      "line": 9074,
       "title": "The removeAttribute(name) method steps are:",
       "steps": [
         {
@@ -9246,7 +9295,7 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 9028,
+      "line": 9089,
       "title": "The toggleAttribute(name, force) method steps are:",
       "steps": [
         {
@@ -9295,7 +9344,7 @@
         "nodes",
         "interface-processinginstruction"
       ],
-      "line": 9058,
+      "line": 9119,
       "title": "The hasAttribute(name) method steps are to return true if this's attribute map[name] exists; otherwise false.",
       "steps": [],
       "hash": "3d91650bbc84d2c0"
@@ -9308,8 +9357,8 @@
         "nodes",
         "interface-comment"
       ],
-      "line": 9081,
-      "title": "To create a comment node given a document document and a string data:",
+      "line": 9142,
+      "title": "To create a comment node given document (a document) and data (a string):",
       "steps": [
         {
           "n": "1",
@@ -9327,7 +9376,7 @@
           "text": "Return comment."
         }
       ],
-      "hash": "e63aa0920f7b3fbc"
+      "hash": "f1d5c12167f16501"
     },
     {
       "key": "dom-comment-comment",
@@ -9337,7 +9386,7 @@
         "nodes",
         "interface-comment"
       ],
-      "line": 9095,
+      "line": 9156,
       "title": "The new Comment(data) constructor steps are to set this's data to data and this's node document to current global object's associated Document.",
       "steps": [],
       "hash": "cc02666d90ef00fb"
@@ -9350,7 +9399,7 @@
         "ranges",
         "boundary-points"
       ],
-      "line": 9181,
+      "line": 9242,
       "title": "The position of a boundary point (nodeA, offsetA) relative to a boundary point (nodeB, offsetB) is before, equal, or after, as returned by these steps:",
       "steps": [
         {
@@ -9404,7 +9453,7 @@
         "ranges",
         "interface-abstractrange"
       ],
-      "line": 9249,
+      "line": 9310,
       "title": "A range is collapsed if its start node is its end node and its start offset is its end offset.",
       "steps": [],
       "hash": "041276c992bd4a06"
@@ -9417,7 +9466,7 @@
         "ranges",
         "interface-abstractrange"
       ],
-      "line": 9271,
+      "line": 9332,
       "title": "The startOffset getter steps are to return the result of running this's get start offset.",
       "steps": [],
       "hash": "6ce3dd083ca987bb"
@@ -9430,7 +9479,7 @@
         "ranges",
         "interface-abstractrange"
       ],
-      "line": 9277,
+      "line": 9338,
       "title": "The endOffset getter steps are to return the result of running this's get end offset.",
       "steps": [],
       "hash": "d76ea7d98a8f880e"
@@ -9443,7 +9492,7 @@
         "ranges",
         "interface-abstractrange"
       ],
-      "line": 9283,
+      "line": 9344,
       "title": "The collapsed getter steps are to return the result of running this's get collapsed.",
       "steps": [],
       "hash": "57ee006adbadc74f"
@@ -9456,10 +9505,10 @@
         "ranges",
         "interface-noderange"
       ],
-      "line": 9308,
-      "title": "The get start offset steps of a NodeRange object range are to return range's start offset.",
+      "line": 9369,
+      "title": "The get start offset steps of range (a NodeRange object) are to return range's start offset.",
       "steps": [],
-      "hash": "7d3bd855636a7083"
+      "hash": "92c374d52b62ab2a"
     },
     {
       "key": "algorithm:NodeRange get end offset",
@@ -9469,10 +9518,10 @@
         "ranges",
         "interface-noderange"
       ],
-      "line": 9313,
-      "title": "The get end offset steps of a NodeRange object range are to return range's end offset.",
+      "line": 9374,
+      "title": "The get end offset steps of range (a NodeRange object) are to return range's end offset.",
       "steps": [],
-      "hash": "bf78d81f396c5f4e"
+      "hash": "b407d5f13ad03021"
     },
     {
       "key": "algorithm:NodeRange get collapsed",
@@ -9482,10 +9531,10 @@
         "ranges",
         "interface-noderange"
       ],
-      "line": 9318,
-      "title": "The get collapsed steps of a NodeRange object range are to return true if range is collapsed; otherwise false.",
+      "line": 9379,
+      "title": "The get collapsed steps of range (a NodeRange object) are to return true if range is collapsed; otherwise false.",
       "steps": [],
-      "hash": "7c5f1f14c7abf453"
+      "hash": "fa52705e3af7b3a4"
     },
     {
       "key": "dom-range-startcontainer",
@@ -9495,7 +9544,7 @@
         "ranges",
         "interface-noderange"
       ],
-      "line": 9325,
+      "line": 9386,
       "title": "The startContainer getter steps are to return this's start node.",
       "steps": [],
       "hash": "88ca64db0503821b"
@@ -9508,7 +9557,7 @@
         "ranges",
         "interface-noderange"
       ],
-      "line": 9331,
+      "line": 9392,
       "title": "The endContainer getter steps are to return this's end node.",
       "steps": [],
       "hash": "94a4ec661463f227"
@@ -9521,7 +9570,7 @@
         "ranges",
         "interface-staticrange"
       ],
-      "line": 9358,
+      "line": 9419,
       "title": "The new StaticRange(init) constructor steps are:",
       "steps": [
         {
@@ -9545,7 +9594,7 @@
         "ranges",
         "interface-staticrange"
       ],
-      "line": 9376,
+      "line": 9437,
       "title": "A StaticRange is valid if all of the following are true:",
       "steps": [],
       "hash": "0ebc130f9b0581eb"
@@ -9558,8 +9607,8 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9508,
-      "title": "The live range pre-remove steps given a node node, are:",
+      "line": 9569,
+      "title": "The live range pre-remove steps given node (a node), are:",
       "steps": [
         {
           "n": "1",
@@ -9597,7 +9646,7 @@
           "text": "For each live range whose end node is parent and end offset is greater than index, decrease its end offset by 1."
         }
       ],
-      "hash": "434d32f4a239a6ee"
+      "hash": "cec23ca98a5ed9e1"
     },
     {
       "key": "dom-range-range",
@@ -9607,7 +9656,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9542,
+      "line": 9603,
       "title": "The new Range() constructor steps are to set this's start and end to (current global object's associated Document, 0).",
       "steps": [],
       "hash": "aff6ef257870f154"
@@ -9620,8 +9669,8 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9557,
-      "title": "To get the common ancestor of a live range range:",
+      "line": 9618,
+      "title": "To get the common ancestor of range (a live range):",
       "steps": [
         {
           "n": "1",
@@ -9639,7 +9688,7 @@
           "text": "Return container."
         }
       ],
-      "hash": "479a294305434b05"
+      "hash": "b48ceb294958e86b"
     },
     {
       "key": "dom-range-commonancestorcontainer",
@@ -9649,7 +9698,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9571,
+      "line": 9632,
       "title": "The commonAncestorContainer getter steps are to return the result of getting the common ancestor of this.",
       "steps": [],
       "hash": "68c4b8610236d0ed"
@@ -9662,8 +9711,8 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9578,
-      "title": "To set the start or end of a range to a boundary point (node, offset):",
+      "line": 9639,
+      "title": "To set the start or end of range to a boundary point (node, offset):",
       "steps": [
         {
           "n": "1",
@@ -9706,7 +9755,7 @@
           "text": "Set range's end to boundaryPoint."
         }
       ],
-      "hash": "689e758ae58f1237"
+      "hash": "1d7b3e39a207fcd4"
     },
     {
       "key": "dom-range-setstart",
@@ -9716,7 +9765,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9619,
+      "line": 9680,
       "title": "The setStart(node, offset) method steps are to set the start of this to boundary point (node, offset).",
       "steps": [],
       "hash": "d3c3b2fe0536ef3d"
@@ -9729,7 +9778,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9625,
+      "line": 9686,
       "title": "The setEnd(node, offset) method steps are to set the end of this to boundary point (node, offset).",
       "steps": [],
       "hash": "7a627e825b1b1d3f"
@@ -9742,7 +9791,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9631,
+      "line": 9692,
       "title": "The setStartBefore(node) method steps are:",
       "steps": [
         {
@@ -9771,7 +9820,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9645,
+      "line": 9706,
       "title": "The setStartAfter(node) method steps are:",
       "steps": [
         {
@@ -9800,7 +9849,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9659,
+      "line": 9720,
       "title": "The setEndBefore(node) method steps are:",
       "steps": [
         {
@@ -9829,7 +9878,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9673,
+      "line": 9734,
       "title": "The setEndAfter(node) method steps are:",
       "steps": [
         {
@@ -9858,7 +9907,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9687,
+      "line": 9748,
       "title": "The collapse(toStart) method steps are to, if toStart is true, set end to start; otherwise set start to end.",
       "steps": [],
       "hash": "ffcf57b925dfed29"
@@ -9871,8 +9920,8 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9693,
-      "title": "To select a node node within a range range:",
+      "line": 9754,
+      "title": "To select node (a node) within range (a range):",
       "steps": [
         {
           "n": "1",
@@ -9900,7 +9949,7 @@
           "text": "Set range's end to boundary point (parent, index plus 1)."
         }
       ],
-      "hash": "30dce0f8f59e65d5"
+      "hash": "9491aa48d1679df5"
     },
     {
       "key": "dom-range-selectnode",
@@ -9910,7 +9959,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9713,
+      "line": 9774,
       "title": "The selectNode(node) method steps are to select node within this.",
       "steps": [],
       "hash": "f88998d517854726"
@@ -9923,7 +9972,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9718,
+      "line": 9779,
       "title": "The selectNodeContents(node) method steps are:",
       "steps": [
         {
@@ -9957,7 +10006,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9736,
+      "line": 9797,
       "title": "The compareBoundaryPoints(how, sourceRange) method steps are:",
       "steps": [
         {
@@ -9996,7 +10045,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9818,
+      "line": 9879,
       "title": "The deleteContents() method steps are:",
       "steps": [
         {
@@ -10090,8 +10139,8 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9892,
-      "title": "To clone part of a CharacterData node given a CharacterData node node, an integer offset, and an integer count:",
+      "line": 9953,
+      "title": "To clone part of a CharacterData node given node (a CharacterData node), offset (an integer), and count (an integer):",
       "steps": [
         {
           "n": "1",
@@ -10114,7 +10163,7 @@
           "text": "Return clone."
         }
       ],
-      "hash": "d864e3b0f69ffdae"
+      "hash": "78bed489daf554fb"
     },
     {
       "key": "concept-range-extract",
@@ -10124,8 +10173,8 @@
         "ranges",
         "interface-range"
       ],
-      "line": 9909,
-      "title": "To extract a live range range:",
+      "line": 9970,
+      "title": "To extract range (a live range):",
       "steps": [
         {
           "n": "1",
@@ -10348,7 +10397,7 @@
           "text": "Return fragment."
         }
       ],
-      "hash": "3cce5581499d058b"
+      "hash": "71982c12cededfd2"
     },
     {
       "key": "dom-range-extractcontents",
@@ -10358,7 +10407,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10104,
+      "line": 10165,
       "title": "The extractContents() method steps are to return the result of extracting this.",
       "steps": [],
       "hash": "655a9744f3f55552"
@@ -10371,8 +10420,8 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10109,
-      "title": "To clone the contents of a live range range:",
+      "line": 10170,
+      "title": "To clone the contents of range (a live range):",
       "steps": [
         {
           "n": "1",
@@ -10555,7 +10604,7 @@
           "text": "Return fragment."
         }
       ],
-      "hash": "5a82da7c6be5cba0"
+      "hash": "512cd1b8aa89b070"
     },
     {
       "key": "dom-range-clonecontents",
@@ -10565,7 +10614,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10268,
+      "line": 10329,
       "title": "The cloneContents() method steps are to return the result of cloning the contents of this.",
       "steps": [],
       "hash": "aacd89bdac6a3966"
@@ -10578,8 +10627,8 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10273,
-      "title": "To insert a node node into a live range range:",
+      "line": 10334,
+      "title": "To insert node (a node) into range (a live range):",
       "steps": [
         {
           "n": "1",
@@ -10647,7 +10696,7 @@
           "text": "If range is collapsed, then set range's end to (parent, newOffset)."
         }
       ],
-      "hash": "2ec0ea606015f575"
+      "hash": "3f1cd31807edaaed"
     },
     {
       "key": "dom-range-insertnode",
@@ -10657,7 +10706,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10368,
+      "line": 10429,
       "title": "The insertNode(node) method steps are to insert node into this.",
       "steps": [],
       "hash": "278a3ea7f38bc758"
@@ -10670,7 +10719,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10373,
+      "line": 10434,
       "title": "The surroundContents(newParent) method steps are:",
       "steps": [
         {
@@ -10719,7 +10768,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10422,
+      "line": 10483,
       "title": "The cloneRange() method steps are to return a new Range object with the same start and end as this.",
       "steps": [],
       "hash": "17f6a18d583568fc"
@@ -10732,7 +10781,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10427,
+      "line": 10488,
       "title": "The detach() method steps are to do nothing. Its functionality (disabling a Range object) was removed, but the method itself is preserved for compatibility.",
       "steps": [],
       "hash": "2b36a0acc2146fab"
@@ -10745,7 +10794,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10445,
+      "line": 10506,
       "title": "The isPointInRange(node, offset) method steps are:",
       "steps": [
         {
@@ -10784,7 +10833,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10482,
+      "line": 10543,
       "title": "The comparePoint(node, offset) method steps are:",
       "steps": [
         {
@@ -10828,7 +10877,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10517,
+      "line": 10578,
       "title": "The intersectsNode(node) method steps are:",
       "steps": [
         {
@@ -10872,7 +10921,7 @@
         "ranges",
         "interface-range"
       ],
-      "line": 10545,
+      "line": 10606,
       "title": "The stringification behavior must run these steps:",
       "steps": [
         {
@@ -10915,8 +10964,8 @@
       "headings": [
         "traversal"
       ],
-      "line": 10596,
-      "title": "To filter a node node within a NodeIterator or TreeWalker object traverser:",
+      "line": 10657,
+      "title": "To filter node (a node) within traverser (a NodeIterator or TreeWalker object):",
       "steps": [
         {
           "n": "1",
@@ -10959,7 +11008,7 @@
           "text": "Return result."
         }
       ],
-      "hash": "3e2bebb7595786dd"
+      "hash": "6f8c606f6ab66921"
     },
     {
       "key": "nodeiterator-pre-removing-steps",
@@ -10969,8 +11018,8 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10666,
-      "title": "The NodeIterator pre-remove steps given a NodeIterator object nodeIterator and node toBeRemovedNode, are:",
+      "line": 10727,
+      "title": "The NodeIterator pre-remove steps given nodeIterator (a NodeIterator object) and toBeRemovedNode (a node), are:",
       "steps": [
         {
           "n": "1",
@@ -10983,7 +11032,7 @@
           "text": "If nodeIterator's candidate reference is non-null, then set nodeIterator's candidate reference to the result of adjusting a node pointer given nodeIterator's ca"
         }
       ],
-      "hash": "12e0f5667b08acc8"
+      "hash": "bed25298b7fd1ab1"
     },
     {
       "key": "nodeiterator-adjust-a-node-pointer",
@@ -10993,8 +11042,8 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10685,
-      "title": "To adjust a node pointer given a node pointer nodePointer, a NodeIterator object nodeIterator, and a node toBeRemovedNode, perform the following steps. They ret",
+      "line": 10746,
+      "title": "To adjust a node pointer given nodePointer (a node pointer), nodeIterator (a NodeIterator object), and toBeRemovedNode (a node), perform the following steps. Th",
       "steps": [
         {
           "n": "1",
@@ -11027,7 +11076,7 @@
           "text": "Return (newNode, false)."
         }
       ],
-      "hash": "fe8ca38130d109ee"
+      "hash": "a5b182230656881a"
     },
     {
       "key": "dom-nodeiterator-root",
@@ -11037,7 +11086,7 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10719,
+      "line": 10781,
       "title": "The root getter steps are to return this's root.",
       "steps": [],
       "hash": "59dfc83f5f977b12"
@@ -11050,7 +11099,7 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10724,
+      "line": 10786,
       "title": "The referenceNode getter steps are to return this's reference's node.",
       "steps": [],
       "hash": "b535c98418225efa"
@@ -11063,7 +11112,7 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10729,
+      "line": 10791,
       "title": "The pointerBeforeReferenceNode getter steps are to return this's reference's pointer before.",
       "steps": [],
       "hash": "06bf7043db735e10"
@@ -11076,7 +11125,7 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10735,
+      "line": 10797,
       "title": "The whatToShow getter steps are to return this's whatToShow.",
       "steps": [],
       "hash": "3113e53f1c725af8"
@@ -11089,7 +11138,7 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10740,
+      "line": 10802,
       "title": "The filter getter steps are to return this's filter.",
       "steps": [],
       "hash": "85f30008c4d27b1b"
@@ -11102,8 +11151,8 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10745,
-      "title": "To traverse, given a NodeIterator object iterator and \"next\" or \"previous\" type:",
+      "line": 10807,
+      "title": "To traverse, given iterator (a NodeIterator object) and type (\"next\" or \"previous\"):",
       "steps": [
         {
           "n": "1",
@@ -11211,7 +11260,7 @@
           "text": "Return result."
         }
       ],
-      "hash": "629b2a4a8fcdfd3a"
+      "hash": "9ef9a1048e83eecd"
     },
     {
       "key": "dom-nodeiterator-nextnode",
@@ -11221,7 +11270,7 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10832,
+      "line": 10894,
       "title": "The nextNode() method steps are to return the result of traversing with this and \"next\".",
       "steps": [],
       "hash": "a9ed83a0a6442784"
@@ -11234,7 +11283,7 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10837,
+      "line": 10899,
       "title": "The previousNode() method steps are to return the result of traversing with this and \"previous\".",
       "steps": [],
       "hash": "ce7449e418ec225e"
@@ -11247,7 +11296,7 @@
         "traversal",
         "interface-nodeiterator"
       ],
-      "line": 10842,
+      "line": 10904,
       "title": "The detach() method steps are to do nothing. Its functionality (disabling a NodeIterator object) was removed, but the method itself is preserved for compatibili",
       "steps": [],
       "hash": "2c2c9d2cc8d1a77b"
@@ -11260,7 +11309,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 10877,
+      "line": 10939,
       "title": "The root getter steps are to return this's root.",
       "steps": [],
       "hash": "da314e896d3c7d99"
@@ -11273,7 +11322,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 10882,
+      "line": 10944,
       "title": "The whatToShow getter steps are to return this's whatToShow.",
       "steps": [],
       "hash": "98caf88f3b2d8ac7"
@@ -11286,7 +11335,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 10887,
+      "line": 10949,
       "title": "The filter getter steps are to return this's filter.",
       "steps": [],
       "hash": "8413453a8c9d97d0"
@@ -11299,7 +11348,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 10892,
+      "line": 10954,
       "title": "The currentNode getter steps are to return this's current.",
       "steps": [],
       "hash": "edf48ee23136a067"
@@ -11312,7 +11361,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 10897,
+      "line": 10959,
       "title": "The currentNode setter steps are to set this's current to the given value.",
       "steps": [],
       "hash": "21f966015d15c553"
@@ -11325,7 +11374,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 10904,
+      "line": 10966,
       "title": "The parentNode() method steps are:",
       "steps": [
         {
@@ -11364,8 +11413,8 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 10926,
-      "title": "To traverse children, given a TreeWalker object walker and \"first\" or \"last\" type:",
+      "line": 10988,
+      "title": "To traverse children, given walker (a TreeWalker object) and type (\"first\" or \"last\"):",
       "steps": [
         {
           "n": "1",
@@ -11443,7 +11492,7 @@
           "text": "Return null."
         }
       ],
-      "hash": "45b4a8a9587aef52"
+      "hash": "13865c8426cf99c3"
     },
     {
       "key": "dom-treewalker-firstchild",
@@ -11453,7 +11502,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 10982,
+      "line": 11044,
       "title": "The firstChild() method steps are to traverse children with this and \"first\".",
       "steps": [],
       "hash": "e33ddec0340d7d98"
@@ -11466,7 +11515,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 10987,
+      "line": 11049,
       "title": "The lastChild() method steps are to traverse children with this and \"last\".",
       "steps": [],
       "hash": "9ca635f671e3e5ce"
@@ -11479,8 +11528,8 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 10992,
-      "title": "To traverse siblings, given a TreeWalker object walker and \"next\" or \"previous\" type:",
+      "line": 11054,
+      "title": "To traverse siblings, given walker (a TreeWalker object) and type (\"next\" or \"previous\"):",
       "steps": [
         {
           "n": "1",
@@ -11548,7 +11597,7 @@
           "text": "If the return value of filtering node within walker is FILTER_ACCEPT, then return null."
         }
       ],
-      "hash": "b3a5fae9a3505eb8"
+      "hash": "35e8cc41ede084de"
     },
     {
       "key": "dom-treewalker-nextsibling",
@@ -11558,7 +11607,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 11041,
+      "line": 11103,
       "title": "The nextSibling() method steps are to traverse siblings with this and \"next\".",
       "steps": [],
       "hash": "58cbbc7bb3d37a26"
@@ -11571,7 +11620,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 11046,
+      "line": 11108,
       "title": "The previousSibling() method steps are to traverse siblings with this and \"previous\".",
       "steps": [],
       "hash": "48ab4df7f6649436"
@@ -11584,7 +11633,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 11051,
+      "line": 11113,
       "title": "The previousNode() method steps are:",
       "steps": [
         {
@@ -11673,7 +11722,7 @@
         "traversal",
         "interface-treewalker"
       ],
-      "line": 11103,
+      "line": 11165,
       "title": "The nextNode() method steps are:",
       "steps": [
         {
@@ -11777,7 +11826,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11253,
+      "line": 11315,
       "title": "A DOMTokenList object set's validation steps for a given token are:",
       "steps": [
         {
@@ -11811,7 +11860,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11273,
+      "line": 11335,
       "title": "A DOMTokenList object set's update steps are:",
       "steps": [
         {
@@ -11835,7 +11884,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11288,
+      "line": 11350,
       "title": "A DOMTokenList object set's serialize steps are to return the result of running get an attribute value given set's element and set's attribute name.",
       "steps": [],
       "hash": "184f01ab8452eec4"
@@ -11848,7 +11897,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11297,
+      "line": 11359,
       "title": "A DOMTokenList object set has these attribute change steps for set's element:",
       "steps": [
         {
@@ -11872,7 +11921,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11312,
+      "line": 11374,
       "title": "When a DOMTokenList object set is created:",
       "steps": [
         {
@@ -11906,7 +11955,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11388,
+      "line": 11450,
       "title": "The length getter steps are to return this's token set's size.",
       "steps": [],
       "hash": "10d6563ef0ed3b65"
@@ -11919,7 +11968,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11397,
+      "line": 11459,
       "title": "The item(index) method steps are:",
       "steps": [
         {
@@ -11943,7 +11992,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11408,
+      "line": 11470,
       "title": "The contains(token) method steps are to return true if this's token set[token] exists; otherwise false.",
       "steps": [],
       "hash": "9dc3a56ca3565916"
@@ -11956,7 +12005,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11414,
+      "line": 11476,
       "title": "The add(tokens&hellip;) method steps are:",
       "steps": [
         {
@@ -11995,7 +12044,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11438,
+      "line": 11500,
       "title": "The remove(tokens&hellip;) method steps are:",
       "steps": [
         {
@@ -12034,7 +12083,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11462,
+      "line": 11524,
       "title": "The toggle(token, force) method steps are:",
       "steps": [
         {
@@ -12083,7 +12132,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11494,
+      "line": 11556,
       "title": "The replace(token, newToken) method steps are:",
       "steps": [
         {
@@ -12127,7 +12176,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11522,
+      "line": 11584,
       "title": "The supports(token) method steps are:",
       "steps": [
         {
@@ -12151,7 +12200,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11535,
+      "line": 11597,
       "title": "The value getter steps are to return the result of running this's serialize steps.",
       "steps": [],
       "hash": "28175bbac417c7ce"
@@ -12164,7 +12213,7 @@
         "sets",
         "interface-domtokenlist"
       ],
-      "line": 11540,
+      "line": 11602,
       "title": "The value setter steps are to set an attribute value for this's element using this's attribute name and the given value.",
       "steps": [],
       "hash": "e0c2af463591ccdd"
@@ -12177,7 +12226,7 @@
         "xpath",
         "mixin-xpathevaluatorbase"
       ],
-      "line": 11614,
+      "line": 11676,
       "title": "The createNSResolver(nodeResolver) method steps are to return nodeResolver.",
       "steps": [],
       "hash": "dcfd9d50e2e40cd5"

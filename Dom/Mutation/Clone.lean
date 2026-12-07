@@ -20,7 +20,7 @@ import Dom.Mutation.Algorithms
 妥当性の保存も live range の調整も mutation record も、
 そちらで既に証明したものがそのまま効く。
 
-step 5 が children に渡す `document` は **copy ではなく引数の document のまま**である。
+step 5.3 が clone the children に渡す `document` は **copy ではなく引数の document のまま**である。
 Document を clone したときに children の copy の node document が copy になるのは、
 `append` の中の adopt が付け替えるからである。ここでもその経路をそのまま使う。
 
@@ -41,7 +41,7 @@ namespace Dom
 copy の node data。parent・children・node document（attribute の node document を含む）以外は
 そのまま写す。
 
-**attribute には新しい id を振る。** 仕様の "clone a single node" step 2.5 は
+**attribute には新しい id を振る。** 仕様の "clone a single node" step 2.6 は
 attribute ごとに clone を作るので、copy の `Attr` は原本とは別のものである。
 `base` から list 順に振る。呼び出し側は `maxAttrId + 1` を渡す。
 -/
@@ -133,7 +133,8 @@ def cloneAppend (s : DOMState) (copy : NodeId) (parent : Option NodeId) :
 "clone a node" を node の列に対して順に行う。
 
 `cloneNode` は `[n]` と parent = null で呼ぶ。step 5 の再帰は
-その node の children と parent = copy で呼ぶ。
+その node の children と parent = copy で呼ぶ。これが §4.4 "clone the children"（step 5.3 が呼ぶ）で、
+その step 1 が children を tree order で clone a node に渡す。
 -/
 def cloneMany : Nat → DOMState → List NodeId → NodeId → Option NodeId →
     Except DOMException (List NodeId × DOMState)
@@ -149,7 +150,7 @@ def cloneMany : Nat → DOMState → List NodeId → NodeId → Option NodeId �
       match cloneAppend s₁ copy parent with
       | .error e => .error e
       | .ok s₂ =>
-        -- step 5
+        -- step 5.3（clone the children）
         match cloneMany fuel s₂ d.children doc (some copy) with
         | .error e => .error e
         | .ok (_, s₃) =>

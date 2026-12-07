@@ -10,10 +10,15 @@
       {
         "alg": "concept-node-clone",
         "step": "5",
-        "text": "If subtree is true, then for each child"
+        "text": "If subtree is true"
+      },
+      {
+        "alg": "clone-the-children",
+        "step": "1",
+        "text": "For each child of node's children, in tree order"
       }
     ],
-    "note": "clone a single node の step 3「node が document なら、node と同じ interface を実装する document を作る」 / clone a node の step 5「subtree なら children を tree order で clone する」。Document の copy に children が自然に生えることは無い。copy が持つのは、原本の children を clone したものだけである。children が無い document を deep に clone したら、copy も children を持たない。"
+    "note": "clone a single node の step 3「node が document なら、node と同じ interface を実装する document を作る」 / clone a node の step 5「subtree なら clone the children を呼ぶ」と、clone the children の step 1「node の children を tree order で clone する」。Document の copy に children が自然に生えることは無い。copy が持つのは、原本の children を clone したものだけである。children が無い document を deep に clone したら、copy も children を持たない。"
   },
   "nodes": [
     { "id": 0, "kind": "document" },

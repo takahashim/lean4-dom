@@ -1962,6 +1962,13 @@
           }
         },
         {
+          "steps": "5.1-5.2",
+          "why": {
+            "reason": "custom-elements",
+            "detail": ""
+          }
+        },
+        {
           "steps": "6",
           "why": {
             "reason": "shadow",
@@ -1969,7 +1976,39 @@
           }
         }
       ],
-      "approx": []
+      "approx": [
+        {
+          "steps": "5.3",
+          "what": "fallbackRegistry と excludeDescendant を渡さない（custom element registry が無く、excludeDescendant は DOM の呼び出しではいつも null）"
+        }
+      ]
+    },
+    {
+      "alg": "clone-the-children",
+      "steps": [
+        "*"
+      ],
+      "impl": [
+        "Dom.cloneMany"
+      ],
+      "spec": [
+        "Dom.cloneMany_spec"
+      ],
+      "omit": [
+        {
+          "steps": "1.1",
+          "why": {
+            "reason": "other",
+            "detail": "excludeDescendant を渡すのは HTML の selectedcontent と SVG の use で、DOM の呼び出し（cloneNode、importNode、range の clone）はどれも null を渡す"
+          }
+        }
+      ],
+      "approx": [
+        {
+          "steps": "1.2",
+          "what": "fallbackRegistry を渡さない（custom element registry が無い）"
+        }
+      ]
     },
     {
       "alg": "clone-a-single-node",
@@ -1988,6 +2027,13 @@
       "omit": [
         {
           "steps": "2.1-2.3",
+          "why": {
+            "reason": "custom-elements",
+            "detail": ""
+          }
+        },
+        {
+          "steps": "2.5",
           "why": {
             "reason": "custom-elements",
             "detail": ""

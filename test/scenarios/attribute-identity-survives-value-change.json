@@ -15,7 +15,7 @@
       },
       {
         "alg": "clone-a-single-node",
-        "step": "2.5",
+        "step": "2.6",
         "text": "For each attribute of node's attribute list"
       }
     ],
