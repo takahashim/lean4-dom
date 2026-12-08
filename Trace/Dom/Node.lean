@@ -77,11 +77,17 @@ def entries : List Entry := [
   { alg := "concept-node-clone"
     impl := [``Dom.cloneNodeIn, ``Dom.cloneMany, ``Dom.cloneAppend]
     spec := [``Dom.CloneOf, ``Dom.cloneNode_cloneOf, ``Dom.cloneNodeIn_deep_spec]
-    omitted := [("3", .hook), ("6", .shadow)] },
+    omitted := [("3", .hook), ("5.1-5.2", .customElements), ("6", .shadow)]
+    approx := [("5.3", "fallbackRegistry と excludeDescendant を渡さない（custom element registry が無く、excludeDescendant は DOM の呼び出しではいつも null）")] },
+  { alg := "clone-the-children"
+    impl := [``Dom.cloneMany]
+    spec := [``Dom.cloneMany_spec]
+    omitted := [("1.1", .other "excludeDescendant を渡すのは HTML の selectedcontent と SVG の use で、DOM の呼び出し（cloneNode、importNode、range の clone）はどれも null を渡す")]
+    approx := [("1.2", "fallbackRegistry を渡さない（custom element registry が無い）")] },
   { alg := "clone-a-single-node"
     impl := [``Dom.cloneSingle, ``Dom.cloneData, ``Dom.cloneDocumentOf, ``Dom.cloneAttrIn]
     spec := [``Dom.cloneNodeIn_shallow_spec]
-    omitted := [("2.1-2.3", .customElements),
+    omitted := [("2.1-2.3", .customElements), ("2.5", .customElements),
                 ("5.2", .todo "document の URL も base URL override も持たない（`dom-node-baseuri` と同じ）"),
                 ("5.3", .customElements),
                 ("5.5", .todo "ProcessingInstruction の attribute map（update attributes from data）が model に無い")]

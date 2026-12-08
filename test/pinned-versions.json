@@ -2,8 +2,8 @@
   "_note": "差分テストを再現するために固定する version。更新するときは、固定 scenario と生成 scenario を両方通してから上げる。",
   "spec": {
     "repository": "https://github.com/whatwg/dom",
-    "commit": "e4f4f4f0ace83fe6c52ab68e047351ce7f2dcd69",
-    "date": "2026-11-15"
+    "commit": "ad06dc4daaf29b7382324948e7a77d9316a5fdd3",
+    "date": "2026-12-07"
   },
   "webidl": {
     "repository": "https://github.com/whatwg/webidl",

@@ -7322,6 +7322,33 @@ step の本文の冒頭の組で書き（`test/README.md` の「`_basis`」）�
 あわせて、`--since` に symlink を通った path を渡すと古い版の scenario が読めずに黙って比べ漏れる所を直し、
 ref が読めなかった scenario では注記の検査を飛ばすようにした（同じ原因の error が重なるだけなので）。
 
+## DOM の固定版を上げた（2026-12-08）
+
+週次の `spec-drift.yml` が 2026-12-07 に失敗したので、DOM を `e4f4f4f`（2026-11-15）から `ad06dc4`（2026-12-07）に上げた。
+Web IDL と ECMA-262 は変わっていない。model の定義と関係は変えず、表・snapshot・scenario の `_basis`・コメントの step 番号を直した。
+
+* DOM `ddfb52f` は element に "keep custom element registry null" を足した。clone a node の step 5 は「subtree なら」の下に
+  5.1-5.3 を持つ形になり、5.1-5.2 は children に渡す fallback registry を決める。clone a single node には copy に
+  この値を写す step 2.5 が入り、attribute を写す step は 2.6 になった。adopt の step 3.3.2 の条件も変わった。
+  model は custom element を扱わないので、clone a node の step 5.1-5.2 と clone a single node の step 2.5 を
+  custom element として除外した（adopt の step 3.3.2 はもともと除外している）。
+* DOM `708a199` は clone a node に excludeDescendant（descendant を copy から外す判定）を足し、children を clone する所を
+  新しい algorithm "clone the children"（§4.4）に切り出した。clone a node の step 5.3 と shadow root の step 6.7 が
+  これを呼ぶ。excludeDescendant を渡すのは HTML の `selectedcontent` と SVG の `use` で、DOM の呼び出し
+  （`cloneNode()`、`importNode()`、range の clone）はどれも null を渡す。そこで新しい algorithm は `cloneMany` の実装として
+  表に載せ、step 1.1（excludeDescendant の判定）を除外、step 1.2 を fallbackRegistry を渡さない近似とした。
+  children の clone を根拠にしていた scenario 2 本（`clone-document-copies-only-its-children`、
+  `clone-node-copies-shape-not-identity`）は、clone a node の step 5 と clone the children の step 1 を指すようにした。
+* DOM `ad06dc4` は editorial で、algorithm の見出しの段落を「parameter 名を型の前に書く」形にそろえた
+  （115 の algorithm の見出しが変わった。step の本文は変わっていない）。このとき length の定義が
+  「To determine the length of a node node, run these steps:」から「… of node (a node):」になり、`spec-trace/extract.rb` が
+  拾えなくなった。この段落は `To <dfn>` で始まらず、「these steps」の句で拾われていたからである。`To` と `<dfn>` の間に
+  二語まで許すようにした。`708a199` の source からの抜き出しは、この変更の前後で変わらない。
+
+`ruby spec-trace/basis.rb --since` で挙がった 51 本のうち、根拠の step の本文が変わったのは上の 2 本と、custom element registry の
+step だけが変わった 2 本（`adopt-node-keeps-an-attribute-on-its-element`、`import-node-keeps-the-namespace`）である。
+残りは見出しの段落が変わっただけである。期待結果はどれも変わらない。
+
 ## 未着手
 
 * ProcessingInstruction の attribute map（§4.13 の `setAttribute` ほか）。
